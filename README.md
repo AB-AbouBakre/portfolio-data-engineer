@@ -48,7 +48,7 @@ Les projets ci-dessous sont documentés à partir de dépôts réels, de rapport
 **Compétences :** modélisation NoSQL, analyse de données, distribution et connexion BI.  
 **Dépôt :** [Projet7-MongoDB-NoSQL](https://github.com/AB-AbouBakre/Projet7-MongoDB-NoSQL) — public.
 
-### Projet 8 — GreenAndCoop : infrastructure de données météo
+### Projet 8 — Construisez et testez une infrastructure de données : GreenAndCoop
 **Besoin :** centraliser, transformer et contrôler des données météo multi-sources pour alimenter les modèles de prévision de consommation électrique.  
 **Travail et outils :** Airbyte, PostgreSQL (`raw`, `analytics`), dbt Core (staging / intermediate / marts), DBT Docs, Docker.  
 **Résultats documentés :** 3 sources (InfoClimat, Weather Underground Ichtegem et La Madeleine), 6 stations dimensionnelles, 1 719 observations standardisées, `dbt test` : **18 PASS / 0 WARN / 0 ERROR**.  
@@ -56,7 +56,7 @@ Les projets ci-dessous sont documentés à partir de dépôts réels, de rapport
 **Compétences :** architecture ELT, ingestion multi-sources, modélisation dbt, tests de données.  
 **Dépôt :** [projet8-greencoop-weather-data-infra](https://github.com/AB-AbouBakre/projet8-greencoop-weather-data-infra) — public.
 
-### Cloud — Modélisation hybride InduTechData et POC temps réel
+### Projet 9 — Modélisez une infrastructure dans le cloud : InduTechData
 **Besoin :** moderniser le système d'information d'InduTechData tout en conservant l'on-premise et démontrer un traitement de tickets clients en temps réel.  
 **Travail et outils :** modélisation hybride on-premise / AWS (S3, Redshift, CDC, VPN, IAM, KMS) ; POC Docker Compose avec producteur Python, Redpanda (topic `client_tickets`), PySpark Structured Streaming, export Parquet Snappy.  
 **Résultats documentés :** 20 tickets générés par exécution du producteur, 1 broker / 1 partition, 10 points de la checklist exercice 2 validés sur 11 (vidéo de soutenance non réalisée).  
@@ -64,7 +64,7 @@ Les projets ci-dessous sont documentés à partir de dépôts réels, de rapport
 **Compétences :** architecture cloud hybride, streaming, conteneurisation, documentation d'architecture.  
 **Dépôt :** [projet-cloud-indutechdata](https://github.com/AB-AbouBakre/projet-cloud-indutechdata) — public.
 
-### Projet 10 — BottleNeck : pipeline de données avec Kestra
+### Projet 10 — Mettez en place un pipeline d'orchestration des flux : BottleNeck
 **Besoin :** rapprocher les exports ERP, liaison et Web d'un marchand de vin, calculer son chiffre d'affaires et produire les extractions de vins premium et ordinaires avec contrôles bloquants.  
 **Travail et outils :** Kestra (3 branches parallèles en DuckDB), Python, SQL, z-score (`ddof=0`, seuil > 2), Docker, alertes webhook.  
 **Résultats vérifiés :** 714 produits rapprochés, compteur de ventes **70 568,60 €**, 30 vins premium, 684 vins ordinaires ; exécution séquentielle 17 tâches / 2 min 13,29 s, parallèle 30 tâches / 2 min 43,87 s avec exports identiques ; test d'échec par doublon ERP bloquant la publication ; rejoué en local avec les mêmes volumes.  
@@ -81,7 +81,7 @@ Les projets ci-dessous sont documentés à partir de dépôts réels, de rapport
 **Valeur :** faciliter la découverte de sorties culturelles avec des réponses vérifiables ; gain de temps utilisateur non mesuré.  
 **Dépôt :** [projet11-puls-events-rag](https://github.com/AB-AbouBakre/projet11-puls-events-rag) — privé (accès sur demande).
 
-### Projet 12 — Sport Data Solution (option B)
+### Projet 12 — Gérez un projet d'infrastructure : Sport Data Solution (option B)
 **Besoin :** simuler, contrôler et valoriser les pratiques sportives des salariés dans le cadre des avantages sportifs.  
 **Travail et outils :** Python (`sport_poc`), PostgreSQL, Jupyter, Google Routes API, Slack webhooks, Streamlit, exports Power BI, worker planifié, `unittest`.  
 **Résultats documentés (recette locale du 30/12/2026) :** 161 salariés / 161 déclarations, 0 ID orphelin, 9 tests unitaires réussis ; 158 nouveaux contrôles de distance et 0 erreur API sur les salariés examinés ; 3 517 activités comptabilisées ; scenarios de coût de 68 480,50 € (DEMO 5 %) à 241 475,50 € (GOOGLE_MAPS 7 %).  
@@ -89,7 +89,7 @@ Les projets ci-dessous sont documentés à partir de dépôts réels, de rapport
 **Compétences :** modélisation PostgreSQL, contrôle qualité, intégration d'API externes, automatisation, reporting.  
 **Dépôt :** [sport-data-solution-option-b](https://github.com/AB-AbouBakre/sport-data-solution-option-b) — privé (accès sur demande).
 
-### Projet 13 — Conception du MVP Puls-Events (AWS)
+### Projet 13 — Passez votre système IA du POC au MVP et réalisez votre portfolio de Data Engineer
 **Besoin :** faire évoluer le POC RAG vers un service multi-utilisateur avec mémoire conversationnelle, contexte géographique, recherche web et monitoring.  
 **Travail et livrables :** analyse des besoins et des utilisateurs, architecture cible AWS Paris (ECS/Fargate, ALB, Cognito, RDS PostgreSQL/pgvector/PostGIS, S3, EventBridge, CloudWatch), macro backlog priorisé, plan sur 10 semaines, estimation build/OPEX paramétrable, registre de risques, grille de recette, support de soutenance.  
 **Résultat :** étude de design et outils de pilotage livrés ; déploiement, mesures de performance et recette du MVP restent à réaliser avec Jérémy. Les hypothèses de budget et de charge sont rendues modifiables dans le classeur de pilotage.  

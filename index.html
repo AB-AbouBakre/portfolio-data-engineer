@@ -90,7 +90,7 @@ code{background:#eef2f4;padding:1px 5px;border-radius:4px;font-size:13px}
 
 <section class="project">
 <div class="meta"><span class="tag">Projet 8</span><span class="tag pub">Dépôt public</span></div>
-<h3>GreenAndCoop — Infrastructure de données météo</h3>
+<h3>Projet 8 — Construisez et testez une infrastructure de données : GreenAndCoop</h3>
 <p><span class="label">Besoin :</span> centraliser, transformer et contrôler des données météo multi-sources pour alimenter les modèles de prévision de consommation électrique.</p>
 <p><span class="label">Outils :</span> Airbyte, PostgreSQL (<code>raw</code>, <code>analytics</code>), dbt Core, DBT Docs, Docker.</p>
 <p><span class="label">Résultats documentés :</span> 3 sources, 6 stations dimensionnelles, 1 719 observations standardisées, <code>dbt test</code> : <strong>18 PASS / 0 WARN / 0 ERROR</strong>.</p>
@@ -99,8 +99,8 @@ code{background:#eef2f4;padding:1px 5px;border-radius:4px;font-size:13px}
 </section>
 
 <section class="project">
-<div class="meta"><span class="tag">Cloud</span><span class="tag pub">Dépôt public</span></div>
-<h3>Modélisation hybride InduTechData et POC temps réel</h3>
+<div class="meta"><span class="tag">Projet 9</span><span class="tag pub">Dépôt public</span></div>
+<h3>Modélisez une infrastructure dans le cloud : InduTechData</h3>
 <p><span class="label">Besoin :</span> moderniser le SI InduTechData sans rompre l'on-premise et démontrer un pipeline de tickets clients en temps réel.</p>
 <p><span class="label">Outils :</span> modélisation on-premise / AWS ; producteur Python, Redpanda (topic <code>client_tickets</code>), PySpark Structured Streaming, export Parquet Snappy, Docker Compose.</p>
 <p><span class="label">Résultats documentés :</span> 20 tickets générés par exécution, 1 broker / 1 partition, 10 points de checklist validés sur 11.</p>
@@ -110,7 +110,7 @@ code{background:#eef2f4;padding:1px 5px;border-radius:4px;font-size:13px}
 
 <section class="project">
 <div class="meta"><span class="tag">Projet 10</span><span class="tag priv">Dépôt privé</span></div>
-<h3>BottleNeck : pipeline de données avec Kestra</h3>
+<h3>Projet 10 — Mettez en place un pipeline d'orchestration des flux : BottleNeck</h3>
 <p><span class="label">Besoin :</span> rapprocher les exports ERP, liaison et Web d'un marchand de vin, calculer son chiffre d'affaires et produire les extractions vins premium et ordinaires avec contrôles bloquants.</p>
 <p><span class="label">Outils :</span> Kestra (3 branches parallèles en DuckDB), Python, SQL, z-score (<code>ddof=0</code>, seuil &gt; 2), Docker, alertes webhook.</p>
 <p><span class="label">Résultats vérifiés :</span> 714 produits rapprochés, compteur de ventes <strong>70 568,60 €</strong>, 30 vins premium, 684 vins ordinaires ; séquentielle 17 tâches / 2 min 13,29 s, parallèle 30 tâches / 2 min 43,87 s à exports identiques ; test d'échec bloquant rejoué en local.</p>
@@ -131,7 +131,7 @@ code{background:#eef2f4;padding:1px 5px;border-radius:4px;font-size:13px}
 
 <section class="project">
 <div class="meta"><span class="tag">Projet 12</span><span class="tag priv">Dépôt privé</span></div>
-<h3>Sport Data Solution — Option B</h3>
+<h3>Projet 12 — Gérez un projet d'infrastructure : Sport Data Solution (option B)</h3>
 <p><span class="label">Besoin :</span> simuler, contrôler et valoriser les pratiques sportives des salariés dans le cadre des avantages sportifs.</p>
 <p><span class="label">Outils :</span> Python (<code>sport_poc</code>), PostgreSQL, Jupyter, Google Routes API, Slack webhooks, Streamlit, exports Power BI, worker planifié, <code>unittest</code>.</p>
 <p><span class="label">Résultats documentés (recette locale du 30/12/2026) :</span> 161 salariés / 161 déclarations, 0 ID orphelin, 9 tests unitaires réussis ; 158 nouveaux contrôles de distance et 0 erreur API ; 3 517 activités comptabilisées ; scenarios de coût de 68 480,50 € à 241 475,50 €.</p>
@@ -141,7 +141,7 @@ code{background:#eef2f4;padding:1px 5px;border-radius:4px;font-size:13px}
 
 <section class="project">
 <div class="meta"><span class="tag">Projet 13</span><span class="tag">Étude de design</span></div>
-<h3>Conception du MVP Puls-Events (AWS)</h3>
+<h3>Projet 13 — Passez votre système IA du POC au MVP et réalisez votre portfolio</h3>
 <p><span class="label">Besoin :</span> faire évoluer le POC RAG vers un service multi-utilisateur avec mémoire conversationnelle, contexte géographique, recherche web et monitoring.</p>
 <p><span class="label">Travail et livrables :</span> analyse des besoins, architecture cible AWS Paris (ECS/Fargate, ALB, Cognito, RDS PostgreSQL/pgvector/PostGIS, S3, EventBridge, CloudWatch), macro backlog priorisé, plan sur 10 semaines, estimation build/OPEX paramétrable, registre de risques, grille de recette et support de soutenance.</p>
 <p><span class="label">Résultat :</span> étude de design et outils de pilotage livrés ; déploiement, mesures de performance et recette du MVP restent à réaliser. Les hypothèses de budget et de charge sont modifiables dans le classeur.</p>
