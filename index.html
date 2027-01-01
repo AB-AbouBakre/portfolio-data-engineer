@@ -1,0 +1,180 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Abdellah ABOU-BAKRE — Portfolio Data Engineer</title>
+<style>
+:root{--navy:#112b3c;--ink:#1e3442;--muted:#52647a;--teal:#176080;--accent:#97d5cf;--bg:#f4f6f5;--card:#fff;--line:#d8e2e6}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 system-ui,-apple-system,Segoe UI,Roboto,sans-serif}
+header{background:var(--navy);color:#fff;padding:56px 24px 48px}
+header .wrap,main{max-width:1000px;margin:auto}
+header p.kicker{letter-spacing:.16em;text-transform:uppercase;color:var(--accent);font-size:13px;margin:0 0 8px}
+h1{font-size:clamp(32px,5vw,48px);line-height:1.12;margin:0 0 14px}
+header p.lead{font-size:19px;color:#d8e5ea;max-width:760px;margin:0 0 20px}
+header a{color:var(--accent);text-decoration:none}header a:hover{text-decoration:underline}
+.badges{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
+.badge{border:1px solid #3c5d70;border-radius:999px;padding:4px 12px;font-size:13px;color:#e6f0f3}
+main{padding:36px 24px 72px}
+h2{color:var(--navy);font-size:26px;margin:46px 0 16px;border-bottom:2px solid var(--accent);padding-bottom:8px}
+h3{color:var(--teal);font-size:19px;margin:0 0 8px;line-height:1.3}
+section.project{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:22px 24px;margin:16px 0;box-shadow:0 1px 3px rgba(17,43,60,.04)}
+section.project p{margin:8px 0}
+.meta{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-bottom:10px}
+.tag{background:#e8f1f3;color:var(--teal);border-radius:6px;padding:2px 9px;font-size:12px;font-weight:600}
+.tag.priv{background:#f4ece0;color:#8a5a15}
+.tag.pub{background:#e5f3e8;color:#22693d}
+.label{font-weight:600;color:var(--navy)}
+.reserve{background:#fbf8f1;border-left:3px solid #d9a441;padding:8px 12px;font-size:14px;color:#5b4b2d;margin-top:10px}
+a{color:var(--teal)}a:hover{text-decoration:underline}
+table{width:100%;border-collapse:collapse;background:var(--card);border:1px solid var(--line);border-radius:10px;overflow:hidden;font-size:14px}
+th,td{text-align:left;padding:10px 12px;border-bottom:1px solid var(--line);vertical-align:top}
+th{background:#e9eff2;color:var(--navy)}
+tr:last-child td{border-bottom:none}
+footer{color:var(--muted);font-size:14px;border-top:1px solid var(--line);padding:24px;margin-top:44px;text-align:center}
+code{background:#eef2f4;padding:1px 5px;border-radius:4px;font-size:13px}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+<p class="kicker">Portfolio Data Engineer</p>
+<p class="kicker">Abdellah ABOU-BAKRE</p>
+<p class="lead">De la collecte et du contrôle de données à un service RAG sourcé et pilotable. Dix projets du parcours OpenClassrooms et deux réalisations complémentaires, documentés à partir de dépôts réels avec leurs résultats et leurs réserves.</p>
+<p><a href="https://github.com/AB-AbouBakre/portfolio-data-engineer">github.com/AB-AbouBakre/portfolio-data-engineer</a> · <a href="https://github.com/AB-AbouBakre">Profil GitHub</a></p>
+<div class="badges"><span class="badge">Ingestion &amp; qualité</span><span class="badge">SQL / NoSQL / dbt</span><span class="badge">Orchestration</span><span class="badge">NLP &amp; RAG</span><span class="badge">Cloud &amp; API</span><span class="badge">Tests &amp; reproductibilité</span></div>
+</div></header>
+<main>
+
+<h2>Compétences démontrées</h2>
+<table><thead><tr><th>Compétence</th><th>Projets illustrant la compétence</th></tr></thead><tbody>
+<tr><td>Collecte, ingestion et qualité</td><td>Projet 6, Projet 8, Projet 10, Projet 11, Projet 12</td></tr>
+<tr><td>Modélisation relationnelle et NoSQL</td><td>Projet 6, Projet 7, NoSQL santé, Projet 8, SciEvent Manager</td></tr>
+<tr><td>Orchestration et pipelines reproductibles</td><td>Projet 8 (Airbyte/dbt), Projet 10 (Kestra), Projet 11 (CI)</td></tr>
+<tr><td>NLP, recherche sémantique et RAG</td><td>Projet 11, Projet 13 (conception MVP)</td></tr>
+<tr><td>Temps réel et streaming</td><td>InduTechData (Redpanda / PySpark)</td></tr>
+<tr><td>Déploiement cloud, conteneurs et API</td><td>Projet 6, InduTechData, SciEvent Manager, Projet 13 (cible AWS)</td></tr>
+<tr><td>Tests, sécurité et documentation</td><td>Projet 10, Projet 11, Projet 12, SciEvent Manager, Projet 13</td></tr>
+</tbody></table>
+
+<h2>Parcours OpenClassrooms</h2>
+
+<section class="project">
+<div class="meta"><span class="tag">Projet 6</span><span class="tag pub">Dépôt public</span></div>
+<h3>Anticipez les besoins en consommation de bâtiments</h3>
+<p><span class="label">Besoin :</span> estimer la consommation énergétique et les émissions GES de 1 653 bâtiments non résidentiels de Seattle à partir de caractéristiques structurelles, puis exposer la prédiction par API.</p>
+<p><span class="label">Outils :</span> Python, pandas, scikit-learn (7 régresseurs, validation croisée 5 folds), BentoML, Pydantic, Docker, Google Cloud Run.</p>
+<p><span class="label">Résultats observés :</span> sur le jeu de test (331 bâtiments), R² énergie <strong>0,665069</strong> (MAE 3 500 933 kBtu) et R² GES <strong>0,713933</strong> (MAE 92,08) ; variable dominante <code>PropertyGFATotal</code> (importance 0,4998 énergie).</p>
+<p class="reserve"><span class="label">Réserves :</span> <code>GridSearchCV</code> dégrade le modèle énergie en test (R² −0,49161) et n'est pas retenu ; déploiement Cloud Run documenté sans log archivé ; dépendances dans <code>bentofile.yaml</code> (<code>requirements.txt</code> vide).</p>
+<p><a href="https://github.com/AB-AbouBakre/oc-projet6-building-energy">Voir le dépôt</a></p>
+</section>
+
+<section class="project">
+<div class="meta"><span class="tag">Mission NoSQL</span><span class="tag pub">Dépôt public</span></div>
+<h3>Migration de données médicales vers MongoDB</h3>
+<p><span class="label">Besoin :</span> migrer 55 500 lignes d'un CSV médical vers une base MongoDB dockerisée, contrôler la qualité et sécuriser l'accès.</p>
+<p><span class="label">Outils :</span> Python/pandas/pymongo, Docker Compose, MongoDB 6.0, 9 index, authentification par rôles, contrôles <code>EXPLAIN</code>.</p>
+<p><span class="label">Résultats documentés :</span> 55 500 lignes → 55 500 documents, 0 valeur manquante, 10 index avec <code>_id</code>, requêtes indexées inférieures à 25 ms sans <code>COLLSCAN</code>, environ 5 500 doublons potentiels signalés (~10 %).</p>
+<p class="reserve"><span class="label">Réserves :</span> temps de requêtes issus du README sans log brut archivé ; doublons métier identifiés mais non résolus.</p>
+<p><a href="https://github.com/AB-AbouBakre/oc-nosql-healthcare-mongodb">Voir le dépôt</a></p>
+</section>
+
+<section class="project">
+<div class="meta"><span class="tag">Projet 7</span><span class="tag pub">Dépôt public</span></div>
+<h3>Conception et analyse d'une base NoSQL (NosCités)</h3>
+<p><span class="label">Besoin :</span> analyser l'impact des locations de courte durée sur l'offre de logements à Paris et Lyon et concevoir une base MongoDB distribuée.</p>
+<p><span class="label">Outils :</span> MongoDB Server, <code>mongosh</code>, Compass, PyMongo, Polars, BI Connector, Tableau ; cluster local avec réplication et sharding.</p>
+<p><span class="label">Résultats observés :</span> 95 885 documents importés pour Paris, dont 76 747 disponibles (80,04 %) ; 89,41 % de logements entiers ; 25 hôtes avec plus de 100 annonces ; exports BI produits.</p>
+<p class="reserve"><span class="label">Réserves :</span> chiffres et exports sur Paris uniquement ; « 105 858 documents » est une estimation attendue pour Paris+Lyon, non un comptage observé ; réplication/sharding documenté sans sorties archivées.</p>
+<p><a href="https://github.com/AB-AbouBakre/Projet7-MongoDB-NoSQL">Voir le dépôt</a></p>
+</section>
+
+<section class="project">
+<div class="meta"><span class="tag">Projet 8</span><span class="tag pub">Dépôt public</span></div>
+<h3>GreenAndCoop — Infrastructure de données météo</h3>
+<p><span class="label">Besoin :</span> centraliser, transformer et contrôler des données météo multi-sources pour alimenter les modèles de prévision de consommation électrique.</p>
+<p><span class="label">Outils :</span> Airbyte, PostgreSQL (<code>raw</code>, <code>analytics</code>), dbt Core, DBT Docs, Docker.</p>
+<p><span class="label">Résultats documentés :</span> 3 sources, 6 stations dimensionnelles, 1 719 observations standardisées, <code>dbt test</code> : <strong>18 PASS / 0 WARN / 0 ERROR</strong>.</p>
+<p class="reserve"><span class="label">Réserves :</span> résultats consignés en notes Markdown sans log brut <code>dbt run/test</code> archivé ; README partiellement inachevé.</p>
+<p><a href="https://github.com/AB-AbouBakre/projet8-greencoop-weather-data-infra">Voir le dépôt</a></p>
+</section>
+
+<section class="project">
+<div class="meta"><span class="tag">Cloud</span><span class="tag pub">Dépôt public</span></div>
+<h3>Modélisation hybride InduTechData et POC temps réel</h3>
+<p><span class="label">Besoin :</span> moderniser le SI InduTechData sans rompre l'on-premise et démontrer un pipeline de tickets clients en temps réel.</p>
+<p><span class="label">Outils :</span> modélisation on-premise / AWS ; producteur Python, Redpanda (topic <code>client_tickets</code>), PySpark Structured Streaming, export Parquet Snappy, Docker Compose.</p>
+<p><span class="label">Résultats documentés :</span> 20 tickets générés par exécution, 1 broker / 1 partition, 10 points de checklist validés sur 11.</p>
+<p class="reserve"><span class="label">Réserves :</span> POC local sans TLS ni authentification, sans débit ni latence mesurés ; « 50 Go/mois » est une hypothèse de l'énoncé ; aucun déploiement AWS effectué.</p>
+<p><a href="https://github.com/AB-AbouBakre/projet-cloud-indutechdata">Voir le dépôt</a></p>
+</section>
+
+<section class="project">
+<div class="meta"><span class="tag">Projet 10</span><span class="tag priv">Dépôt privé</span></div>
+<h3>BottleNeck : pipeline de données avec Kestra</h3>
+<p><span class="label">Besoin :</span> rapprocher les exports ERP, liaison et Web d'un marchand de vin, calculer son chiffre d'affaires et produire les extractions vins premium et ordinaires avec contrôles bloquants.</p>
+<p><span class="label">Outils :</span> Kestra (3 branches parallèles en DuckDB), Python, SQL, z-score (<code>ddof=0</code>, seuil &gt; 2), Docker, alertes webhook.</p>
+<p><span class="label">Résultats vérifiés :</span> 714 produits rapprochés, compteur de ventes <strong>70 568,60 €</strong>, 30 vins premium, 684 vins ordinaires ; séquentielle 17 tâches / 2 min 13,29 s, parallèle 30 tâches / 2 min 43,87 s à exports identiques ; test d'échec bloquant rejoué en local.</p>
+<p class="reserve"><span class="label">Réserves :</span> durées observées sur un poste, pas un benchmark contrôlé ; parallèle plus lente sur ce petit jeu ; montant = compteur de ventes fourni, pas un CA mensuel ; <code>data/raw</code> non versionné.</p>
+<p><a href="https://github.com/AB-AbouBakre/bottleneck-kestra-pipeline">Voir le dépôt (accès sur demande)</a></p>
+</section>
+
+<section class="project">
+<div class="meta"><span class="tag">Projet 11</span><span class="tag priv">Dépôt privé</span></div>
+<h3>Puls-Events : assistant culturel en Bretagne (RAG)</h3>
+<p><span class="label">Besoin :</span> recommander des événements culturels bretons avec des sources consultables et des filtres de ville, période et type.</p>
+<p><span class="label">Outils :</span> OpenAgenda, LangChain, Mistral (<code>mistral-embed</code> 1 024 dimensions), FAISS <code>IndexFlatIP</code>, Streamlit, <code>unittest</code>, GitHub Actions.</p>
+<p><span class="label">Résultats vérifiés :</span> 18 937 fiches candidates → <strong>4 678 événements</strong> et <strong>7 525 blocs/vecteurs</strong> ; <strong>172 tests unitaires réussis</strong> (rejoués le 01/01/2027 sur le dépôt GitHub, sans appel Mistral) ; 20 questions annotées ; rapport 8 pages et présentation 12 diapositives.</p>
+<p><span class="label">Valeur :</span> faciliter la découverte culturelle par des réponses sourcées et des filtres explicites ; gain de temps utilisateur non mesuré.</p>
+<p class="reserve"><span class="label">Réserves :</span> v4 (17/17 exécutions) et 5 retests v5 conservés comme archives avec relecture qualitative partielle (12 satisfaisants / 5 partiels en v4) ; pas de score global de la version actuelle ; 53 séances à la borne inclusive du 11/12/2025 ; fonctionnement vérifié en local, machine vierge non vérifiée.</p>
+<p><a href="https://github.com/AB-AbouBakre/projet11-puls-events-rag">Voir le dépôt (accès sur demande)</a></p>
+</section>
+
+<section class="project">
+<div class="meta"><span class="tag">Projet 12</span><span class="tag priv">Dépôt privé</span></div>
+<h3>Sport Data Solution — Option B</h3>
+<p><span class="label">Besoin :</span> simuler, contrôler et valoriser les pratiques sportives des salariés dans le cadre des avantages sportifs.</p>
+<p><span class="label">Outils :</span> Python (<code>sport_poc</code>), PostgreSQL, Jupyter, Google Routes API, Slack webhooks, Streamlit, exports Power BI, worker planifié, <code>unittest</code>.</p>
+<p><span class="label">Résultats documentés (recette locale du 30/12/2026) :</span> 161 salariés / 161 déclarations, 0 ID orphelin, 9 tests unitaires réussis ; 158 nouveaux contrôles de distance et 0 erreur API ; 3 517 activités comptabilisées ; scenarios de coût de 68 480,50 € à 241 475,50 €.</p>
+<p class="reserve"><span class="label">Réserves :</span> activités simulées y compris en mode <code>GOOGLE_MAPS</code> ; coût bien-être indicatif, pas un coût marginal ; fichiers RH et secrets absents du dépôt.</p>
+<p><a href="https://github.com/AB-AbouBakre/sport-data-solution-option-b">Voir le dépôt (accès sur demande)</a></p>
+</section>
+
+<section class="project">
+<div class="meta"><span class="tag">Projet 13</span><span class="tag">Étude de design</span></div>
+<h3>Conception du MVP Puls-Events (AWS)</h3>
+<p><span class="label">Besoin :</span> faire évoluer le POC RAG vers un service multi-utilisateur avec mémoire conversationnelle, contexte géographique, recherche web et monitoring.</p>
+<p><span class="label">Travail et livrables :</span> analyse des besoins, architecture cible AWS Paris (ECS/Fargate, ALB, Cognito, RDS PostgreSQL/pgvector/PostGIS, S3, EventBridge, CloudWatch), macro backlog priorisé, plan sur 10 semaines, estimation build/OPEX paramétrable, registre de risques, grille de recette et support de soutenance.</p>
+<p><span class="label">Résultat :</span> étude de design et outils de pilotage livrés ; déploiement, mesures de performance et recette du MVP restent à réaliser. Les hypothèses de budget et de charge sont modifiables dans le classeur.</p>
+<p><span class="label">Compétences :</span> cadrage, conception cloud, estimation des coûts, gestion des risques, préparation de recette.</p>
+</section>
+
+<h2>Réalisations complémentaires</h2>
+
+<section class="project">
+<div class="meta"><span class="tag">Application indépendante</span><span class="tag priv">Dépôt privé</span></div>
+<h3>SciEvent Manager — gestion de manifestations scientifiques</h3>
+<p><span class="label">Besoin :</span> gérer en FR/EN inscriptions, paiements, reçus, attestations et présences avec isolation par institution.</p>
+<p><span class="label">Outils :</span> React, TypeScript, Vite, Supabase (Auth, PostgreSQL, RLS), Cloudflare Pages, Docker/nginx, PGlite.</p>
+<p><span class="label">Résultats vérifiés :</span> <strong>300 assertions RLS</strong> réussies sur PostgreSQL Supabase hébergé, 24 tests locaux <code>npm test</code>, 16 tables sous RLS sans privilèges <code>anon</code>, 3 migrations SQL, 6 rôles ; page de connexion publique vérifiée sur <a href="https://scievent-manager.pages.dev/">scievent-manager.pages.dev</a>.</p>
+<p class="reserve"><span class="label">Réserves :</span> données ICNMA2026 privées dans Supabase ; mode démo en <code>localStorage</code> non sécurisé (données fictives) ; recette navigateur Auth/PostgREST et restauration de sauvegarde restent à valider.</p>
+<p><a href="https://github.com/AB-AbouBakre/scievent-manager">Voir le dépôt (accès sur demande)</a></p>
+</section>
+
+<section class="project">
+<div class="meta"><span class="tag">Reproductibilité</span><span class="tag pub">Dépôt public</span></div>
+<h3>Case detection in a two-group epidemic model</h3>
+<p><span class="label">Besoin :</span> fournir données synthétiques et scripts reproduisant une étude d'identifiabilité et de stabilité de reconstruction.</p>
+<p><span class="label">Outils :</span> Python 3.13, <code>reproduction/multitime.py</code>, <code>reproduction/diagnostics.py</code>, paramètres et diagnostics JSON.</p>
+<p><span class="label">Résultats :</span> 48 directions de perturbation, graine <code>20261031</code>, <code>rho_reconstructed = 0,6</code>, <code>identity_defect = 0,0</code>, erreur affine maximale <code>8,92e-12</code>.</p>
+<p class="reserve"><span class="label">Réserves :</span> simulation numérique de recherche, pas un indicateur métier Data Engineering ; scripts distribués dans une archive ZIP, reproduction non relancée.</p>
+<p><a href="https://github.com/AB-AbouBakre/epidemic-detection-reproducibility">Voir le dépôt</a></p>
+</section>
+
+<h2>Valeur ajoutée et accès aux dépôts</h2>
+<p>La démarche suivie sur l'ensemble du parcours privilégie des pipelines reproductibles, des contrôles de qualité explicites et une distinction claire entre résultats mesurés et hypothèses : chaque projet documente ses sources, ses critères d'acceptation et les limites de ses mesures. Cette rigueur s'applique autant aux données métier qu'aux estimations budgétaires du Projet 13.</p>
+<p><span class="label">Accès au jury :</span> les dépôts publics sont directement consultables ; les quatre dépôts privés (<code>bottleneck-kestra-pipeline</code>, <code>projet11-puls-events-rag</code>, <code>sport-data-solution-option-b</code>, <code>scievent-manager</code>) et les livrables du Projet 13 sont partagés sur demande par ajout comme collaborateur sur le compte <a href="https://github.com/AB-AbouBakre">AB-AbouBakre</a>. Aucun secret ni jeu de données personnel n'est publié dans ce portfolio.</p>
+
+<footer>Abdellah ABOU-BAKRE · Portfolio Data Engineer · Version finale pour le dépôt du Projet 13 (décembre 2026)</footer>
+</main>
+</body>
+</html>
