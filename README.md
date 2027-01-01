@@ -1,12 +1,44 @@
 # Abdellah ABOU-BAKRE — Portfolio Data Engineer
 
-Portfolio professionnel du parcours Data Engineer OpenClassrooms : neuf projets du parcours et deux réalisations complémentaires, complété pour le dépôt final du Projet 13 (décembre 2026).
+Portfolio professionnel du parcours Data Engineer OpenClassrooms : les 13 projets du parcours (modules, projets 6 à 13) et deux réalisations complémentaires, complété pour le dépôt final du Projet 13 (décembre 2026).
 
 - **Dépôt GitHub :** https://github.com/AB-AbouBakre/portfolio-data-engineer
 - **Page de présentation (GitHub Pages) :** https://ab-aboubakre.github.io/portfolio-data-engineer/
 - **Contact professionnel :** via le profil GitHub `AB-AbouBakre`
 
 Les projets ci-dessous sont documentés à partir de dépôts réels, de rapports et de sorts d'exécution conservés. Les résultats sont donnés avec leur périmètre et leurs réserves : aucune mesure non reproduite n'est présentée comme une performance générale. Les dépôts marqués **privé** sont communiqués au jury sur demande (ajout comme collaborateur ou passage en public) ; aucun secret, identifiant ni donnée personnelle n'est publié ici.
+
+## Index complet du parcours Data Engineer (13 projets)
+
+Les projets 1 à 5 sont des modules et exercices validés sur la plateforme OpenClassrooms ; ils sont introduits dans la section « Modules et exercices » ci-dessous. Les projets 6 à 13 disposent d'une fiche détaillée avec outils, résultats et réserves.
+
+| N° | Intitulé officiel OpenClassrooms | Volume | État | Détail / dépôt |
+|---:|---|---:|---|---|
+| 1 | Découvrez votre formation de Data Engineer | 13 h | Approuvé | Travaux sur la plateforme |
+| 2 | Analysez les données de systèmes éducatifs | 30 h | Approuvé | Travaux sur la plateforme |
+| 3 | Entraînez-vous avec SQL et créez votre BDD | 30 h | Approuvé | Travaux sur la plateforme |
+| 4 | Auditez un environnement de données | 40 h | Approuvé | Travaux sur la plateforme |
+| 5 | Maintenez et documentez un système de stockage des données sécurisé et performant | 40 h | Approuvé | Travaux sur la plateforme |
+| 6 | Anticipez les besoins en consommation de bâtiments | 50 h | Réalisé | Fiche ci-dessous · [Dépôt public](https://github.com/AB-AbouBakre/oc-projet6-building-energy) |
+| 7 | Concevez et analysez une base de données NoSQL | 50 h | Réalisé | Fiche ci-dessous · [Dépôt public](https://github.com/AB-AbouBakre/Projet7-MongoDB-NoSQL) |
+| 8 | Construisez et testez une infrastructure de données | 50 h | Réalisé | Fiche ci-dessous · [Dépôt public](https://github.com/AB-AbouBakre/projet8-greencoop-weather-data-infra) |
+| 9 | Modélisez une infrastructure dans le cloud | 60 h | Réalisé | Fiche ci-dessous · [Dépôt public](https://github.com/AB-AbouBakre/projet-cloud-indutechdata) |
+| 10 | Mettez en place un pipeline d'orchestration des flux | 70 h | Réalisé | Fiche ci-dessous · Dépôt privé sur demande |
+| 11 | Concevez et déployez un système RAG | 50 h | Réalisé | Fiche ci-dessous · Dépôt privé sur demande |
+| 12 | Gérez un projet d'infrastructure | 70 h | Réalisé | Fiche ci-dessous · Dépôt privé sur demande |
+| 13 | Passez votre système IA du POC au MVP et réalisez votre portfolio de Data Engineer | 50 h | Livrables remis, soutenance programmée | Fiche ci-dessous · [Portfolio](https://github.com/AB-AbouBakre/portfolio-data-engineer) |
+
+Mission NoSQL santé (« Migrez des données médicales à l'aide du NoSQL ») et deux réalisations complémentaires sont documentées en complément de cet index, avec leurs dépôts publics.
+
+## Modules et exercices (projets 1 à 5)
+
+Ces cinq modules valident les fondamentaux du parcours avant les projets de mise en pratique. Aucun dépôt GitHub ni résultat chiffré n'y est associé : ils sont présentés par leur intitulé officiel et les compétences attendues, sans chiffre attribué.
+
+1. **Découvrez votre formation de Data Engineer** (13 h) — cadrage du parcours, du rôle de Data Engineer et des compétences à acquérir.
+2. **Analysez les données de systèmes éducatifs** (30 h) — exploration et analyse de jeux de données de systèmes éducatifs, lecture critique et restitution.
+3. **Entraînez-vous avec SQL et créez votre BDD** (30 h) — requêtage SQL, conception et création d'une base de données relationnelle.
+4. **Auditez un environnement de données** (40 h) — recensement des sources, des flux et des contrôles d'un environnement de données existant.
+5. **Maintenez et documentez un système de stockage des données sécurisé et performant** (40 h) — maintenance, documentation, sécurité et performance d'un stockage de données.
 
 ## Synthèse des compétences démontrées
 
