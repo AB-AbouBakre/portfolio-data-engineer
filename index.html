@@ -4,204 +4,443 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Abdellah ABOU-BAKRE — Portfolio Data Engineer</title>
+<meta name="description" content="Portfolio Data Engineer d'Abdellah ABOU-BAKRE : 13 projets du parcours OpenClassrooms et deux réalisations complémentaires, avec résultats vérifiés et réserves.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;600&display=swap" rel="stylesheet">
 <style>
-:root{--navy:#112b3c;--ink:#1e3442;--muted:#52647a;--teal:#176080;--accent:#97d5cf;--bg:#f4f6f5;--card:#fff;--line:#d8e2e6}
-*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 system-ui,-apple-system,Segoe UI,Roboto,sans-serif}
-header{background:var(--navy);color:#fff;padding:56px 24px 48px}
-header .wrap,main{max-width:1000px;margin:auto}
-header p.kicker{letter-spacing:.16em;text-transform:uppercase;color:var(--accent);font-size:13px;margin:0 0 8px}
-h1{font-size:clamp(32px,5vw,48px);line-height:1.12;margin:0 0 14px}
-header p.lead{font-size:19px;color:#d8e5ea;max-width:760px;margin:0 0 20px}
-header a{color:var(--accent);text-decoration:none}header a:hover{text-decoration:underline}
-.badges{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
-.badge{border:1px solid #3c5d70;border-radius:999px;padding:4px 12px;font-size:13px;color:#e6f0f3}
-main{padding:36px 24px 72px}
-h2{color:var(--navy);font-size:26px;margin:46px 0 16px;border-bottom:2px solid var(--accent);padding-bottom:8px}
-h3{color:var(--teal);font-size:19px;margin:0 0 8px;line-height:1.3}
-section.project{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:22px 24px;margin:16px 0;box-shadow:0 1px 3px rgba(17,43,60,.04)}
-section.project p{margin:8px 0}
-.meta{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-bottom:10px}
-.tag{background:#e8f1f3;color:var(--teal);border-radius:6px;padding:2px 9px;font-size:12px;font-weight:600}
-.tag.priv{background:#f4ece0;color:#8a5a15}
-.tag.pub{background:#e5f3e8;color:#22693d}
-.label{font-weight:600;color:var(--navy)}
-.reserve{background:#fbf8f1;border-left:3px solid #d9a441;padding:8px 12px;font-size:14px;color:#5b4b2d;margin-top:10px}
-a{color:var(--teal)}a:hover{text-decoration:underline}
-table{width:100%;border-collapse:collapse;background:var(--card);border:1px solid var(--line);border-radius:10px;overflow:hidden;font-size:14px}
-th,td{text-align:left;padding:10px 12px;border-bottom:1px solid var(--line);vertical-align:top}
-th{background:#e9eff2;color:var(--navy)}
+:root{color-scheme:dark;--bg:#0d1017;--panel:#161a23;--ink:#e8ebf1;--soft:#9aa3b2;--main:#49afa8;--accent:#97d5cf;--cyan:#7ee0ff;--warn:#e0b463;--line:#262b36}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.62 Inter,system-ui,-apple-system,sans-serif;overflow-x:clip}
+h1,h2,h3,h4{font-family:"Space Grotesk",system-ui,sans-serif;line-height:1.08;margin:0}
+h2{font-size:clamp(28px,4vw,42px);margin-bottom:10px}
+a{color:inherit}
+a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+code{background:#1d2530;padding:1px 6px;border-radius:5px;font-size:.88em;color:var(--accent)}
+.wrap{max-width:1240px;margin:0 auto;padding:0 22px}
+section{padding:72px 0}
+.note{color:var(--soft);font-size:15px;margin:0 0 26px;max-width:78ch}
+.label{font-weight:600;color:var(--ink)}
+.reserve{background:rgba(224,180,99,.08);border-left:3px solid var(--warn);padding:10px 14px;border-radius:0 8px 8px 0;font-size:14px;color:#e6d3ad;margin:12px 0 0}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+
+/* Navigation */
+nav{position:sticky;top:0;z-index:20;background:rgba(13,16,23,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:62px;flex-wrap:wrap}
+nav b{font-family:"Space Grotesk",sans-serif;font-size:18px;letter-spacing:.01em}
+nav ul{display:flex;gap:20px;list-style:none;margin:0;padding:0;flex-wrap:wrap}
+nav a{text-decoration:none;font-weight:600;font-size:15px;padding:10px 0;display:inline-block;color:var(--soft)}
+nav a:hover{color:var(--accent)}
+
+/* Hero */
+#about{background:radial-gradient(circle at 80% 38%,rgba(73,175,168,.20),transparent 56%),var(--bg);position:relative;min-height:calc(100svh - 63px);display:flex;align-items:center;padding:80px 0 120px!important;border-bottom:1px solid var(--line)}
+#about h1{font-size:clamp(40px,7vw,76px)}
+#about .role{font-size:clamp(20px,2.4vw,26px);margin:14px 0 22px;color:var(--accent)}
+#about p{max-width:66ch;color:var(--soft);font-size:clamp(17px,1.5vw,19px)}
+#about .facts{display:flex;gap:10px;flex-wrap:wrap;margin:22px 0 0;list-style:none;padding:0}
+#about .facts li{border:1px solid var(--line);background:rgba(22,26,35,.7);border-radius:999px;padding:5px 14px;font-size:13px;color:var(--soft)}
+.links{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
+.links a{background:var(--main);color:#081318;text-decoration:none;font-weight:600;padding:12px 22px;border-radius:999px;min-height:44px;display:inline-flex;align-items:center}
+.links a:hover{filter:brightness(1.08)}
+.links a.alt{background:none;color:var(--ink);border:1px solid var(--line)}
+.down{position:absolute;left:50%;bottom:28px;transform:translateX(-50%);display:flex;flex-direction:column;align-items:center;gap:4px;color:var(--soft);text-decoration:none;font-size:14px;font-weight:600;padding:8px}
+.down span{font-size:22px;animation:bob 1.8s ease-in-out infinite}
+.down:hover{color:var(--ink)}
+@keyframes bob{50%{transform:translateY(6px)}}
+
+/* Cartes projets */
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(285px,1fr));gap:20px}
+.card{perspective:1200px;height:390px}
+.inner{position:relative;width:100%;height:100%;transition:transform .55s;transform-style:preserve-3d}
+.card.open .inner{transform:rotateY(180deg)}
+.face{position:absolute;inset:0;backface-visibility:hidden;-webkit-backface-visibility:hidden;border-radius:16px;overflow:hidden;background:var(--panel);border:1px solid var(--line);display:flex;flex-direction:column}
+.front{cursor:pointer;padding:0;font:inherit;color:inherit;text-align:start;justify-content:space-between;transition:border-color .2s,background .2s}
+.front:hover{border-color:var(--main);background:#1b2130}
+.front .more{color:var(--soft);font-weight:600;font-size:14px;padding:0 22px 20px}
+.front:hover .more{color:var(--accent)}
+.front h3{font-size:clamp(19px,1.8vw,23px);padding:18px 22px 0;flex:1}
+.front .tagline{color:var(--soft);font-size:14px;padding:0 22px 14px;line-height:1.45}
+.pic{flex:none;height:140px;display:flex;align-items:center;justify-content:center;background:radial-gradient(circle at 50% 55%,color-mix(in srgb,currentColor 16%,transparent),transparent 62%),#12151d;border-bottom:1px solid var(--line)}
+.pic svg{width:66px;height:66px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;transition:transform .3s}
+.front:hover .pic svg{transform:scale(1.07)}
+small.tag{display:block;font:600 12px Inter,sans-serif;letter-spacing:.09em;text-transform:uppercase;color:var(--accent);margin-bottom:7px}
+.back{transform:rotateY(180deg);padding:18px;gap:9px;overflow:auto}
+.back h3{font-size:18px;margin-bottom:2px}
+.back p{margin:0;color:var(--soft);font-size:13.5px;line-height:1.5}
+.back p b{color:var(--ink)}
+.badges{display:flex;gap:7px;flex-wrap:wrap;margin-top:2px}
+.badge{border:1px solid var(--line);border-radius:999px;padding:2px 9px;font-size:11.5px;color:var(--soft)}
+.badge.pub{border-color:#2d5a49;color:#8cd9b4}
+.badge.priv{border-color:#6b532b;color:var(--warn)}
+.back .row{display:flex;gap:9px;flex-wrap:wrap;margin-top:auto;padding-top:8px}
+.back a,.back button{min-height:40px;padding:9px 14px;border-radius:999px;font:600 13.5px Inter,sans-serif;cursor:pointer;text-decoration:none;display:inline-flex;align-items:center}
+.back a{background:var(--main);color:#081318}
+.back button{background:none;border:1px solid var(--line);color:var(--ink)}
+
+/* Tableaux et sections */
+table{width:100%;border-collapse:collapse;background:var(--panel);border:1px solid var(--line);border-radius:14px;overflow:hidden;font-size:14px}
+th,td{text-align:left;padding:11px 14px;border-bottom:1px solid var(--line);vertical-align:top;color:var(--soft)}
+th{background:#1d2330;color:var(--ink);font-weight:600}
+td b{color:var(--ink)}
 tr:last-child td{border-bottom:none}
-footer{color:var(--muted);font-size:14px;border-top:1px solid var(--line);padding:24px;margin-top:44px;text-align:center}
-code{background:#eef2f4;padding:1px 5px;border-radius:4px;font-size:13px}
+#formations{background:var(--panel);border-block:1px solid var(--line)}
+.forma{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:20px}
+.forma article{display:flex;gap:18px;align-items:center;background:var(--bg);border:1px solid var(--line);border-radius:16px;padding:22px}
+.forma .logo{width:54px;height:54px;border-radius:12px;border:1px solid var(--line);background:#12151d;color:var(--accent);display:flex;align-items:center;justify-content:center;font-family:"Space Grotesk",sans-serif;font-weight:700;font-size:20px;flex:none}
+.forma h3{font-size:22px}
+.forma .when{color:var(--soft);font-size:14px;margin:6px 0 4px}
+.forma p{margin:0;color:var(--soft);font-size:14px}
+.modules{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px;margin-top:18px}
+.modules article{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:18px}
+.modules small{color:var(--accent);font-weight:600;font-size:12px;letter-spacing:.06em}
+.modules h3{font-size:17px;margin:6px 0}
+.modules p{color:var(--soft);font-size:13.5px;margin:0}
+
+/* Détails vérifiés */
+details.detail{background:var(--panel);border:1px solid var(--line);border-radius:14px;margin:12px 0;padding:15px 20px}
+details.detail summary{cursor:pointer;font-family:"Space Grotesk",sans-serif;font-weight:600;font-size:17px;color:var(--ink);list-style:none;display:flex;justify-content:space-between;gap:12px;align-items:center}
+details.detail summary::-webkit-details-marker{display:none}
+details.detail summary::after{content:"＋";color:var(--accent);font-size:20px}
+details.detail[open] summary::after{content:"−"}
+details.detail .body{margin-top:14px;border-top:1px solid var(--line);padding-top:12px}
+details.detail p{margin:0 0 9px;color:var(--soft);font-size:14.5px}
+details.detail a{color:var(--accent)}
+
+#contact{background:#090b10;border-top:1px solid var(--line)}
+#contact p{color:var(--soft);max-width:70ch}
+footer{background:#090b10;color:#8a909b;font-size:14px;padding:0 0 34px}
 </style>
 </head>
 <body>
-<header><div class="wrap">
-<p class="kicker">Portfolio Data Engineer</p>
-<p class="kicker">Abdellah ABOU-BAKRE</p>
-<p class="lead">De la collecte et du contrôle de données à un service RAG sourcé et pilotable. Les 13 projets du parcours OpenClassrooms et deux réalisations complémentaires, documentés à partir de dépôts réels avec leurs résultats et leurs réserves.</p>
-<p><a href="https://github.com/AB-AbouBakre/portfolio-data-engineer">github.com/AB-AbouBakre/portfolio-data-engineer</a> · <a href="https://github.com/AB-AbouBakre">Profil GitHub</a></p>
-<div class="badges"><span class="badge">Ingestion &amp; qualité</span><span class="badge">SQL / NoSQL / dbt</span><span class="badge">Orchestration</span><span class="badge">NLP &amp; RAG</span><span class="badge">Cloud &amp; API</span><span class="badge">Tests &amp; reproductibilité</span></div>
-</div></header>
-<main>
 
-<h2>Index complet du parcours Data Engineer (13 projets)</h2>
-<p>Les projets 1 à 5 sont des modules et exercices validés sur la plateforme OpenClassrooms ; ils sont introduits dans la section « Modules et exercices » ci-dessous. Les projets 6 à 13 disposent d'une fiche détaillée avec outils, résultats et réserves.</p>
-<table><thead><tr><th>N°</th><th>Intitulé officiel OpenClassrooms</th><th>Volume</th><th>État</th><th>Détail / dépôt</th></tr></thead><tbody>
-<tr><td>1</td><td>Découvrez votre formation de Data Engineer</td><td>13 h</td><td>Approuvé</td><td>Travaux sur la plateforme</td></tr>
-<tr><td>2</td><td>Analysez les données de systèmes éducatifs</td><td>30 h</td><td>Approuvé</td><td>Travaux sur la plateforme</td></tr>
-<tr><td>3</td><td>Entraînez-vous avec SQL et créez votre BDD</td><td>30 h</td><td>Approuvé</td><td>Travaux sur la plateforme</td></tr>
-<tr><td>4</td><td>Auditez un environnement de données</td><td>40 h</td><td>Approuvé</td><td>Travaux sur la plateforme</td></tr>
-<tr><td>5</td><td>Maintenez et documentez un système de stockage des données sécurisé et performant</td><td>40 h</td><td>Approuvé</td><td>Travaux sur la plateforme</td></tr>
-<tr><td>6</td><td>Anticipez les besoins en consommation de bâtiments</td><td>50 h</td><td>Réalisé</td><td>Fiche ci-dessous · <a href="https://github.com/AB-AbouBakre/oc-projet6-building-energy">Dépôt public</a></td></tr>
-<tr><td>7</td><td>Concevez et analysez une base de données NoSQL</td><td>50 h</td><td>Réalisé</td><td>Fiche ci-dessous · <a href="https://github.com/AB-AbouBakre/Projet7-MongoDB-NoSQL">Dépôt public</a></td></tr>
-<tr><td>8</td><td>Construisez et testez une infrastructure de données</td><td>50 h</td><td>Réalisé</td><td>Fiche ci-dessous · <a href="https://github.com/AB-AbouBakre/projet8-greencoop-weather-data-infra">Dépôt public</a></td></tr>
-<tr><td>9</td><td>Modélisez une infrastructure dans le cloud</td><td>60 h</td><td>Réalisé</td><td>Fiche ci-dessous · <a href="https://github.com/AB-AbouBakre/projet-cloud-indutechdata">Dépôt public</a></td></tr>
-<tr><td>10</td><td>Mettez en place un pipeline d'orchestration des flux</td><td>70 h</td><td>Réalisé</td><td>Fiche ci-dessous · Dépôt privé sur demande</td></tr>
-<tr><td>11</td><td>Concevez et déployez un système RAG</td><td>50 h</td><td>Réalisé</td><td>Fiche ci-dessous · Dépôt privé sur demande</td></tr>
-<tr><td>12</td><td>Gérez un projet d'infrastructure</td><td>70 h</td><td>Réalisé</td><td>Fiche ci-dessous · Dépôt privé sur demande</td></tr>
-<tr><td>13</td><td>Passez votre système IA du POC au MVP et réalisez votre portfolio de Data Engineer</td><td>50 h</td><td>Livrables remis, soutenance programmée</td><td>Fiche ci-dessous · <a href="https://github.com/AB-AbouBakre/portfolio-data-engineer">Portfolio</a></td></tr>
-</tbody></table>
-<p>Mission NoSQL santé (« Migrez des données médicales à l'aide du NoSQL ») et deux réalisations complémentaires sont documentées en complément de cet index, avec leurs dépôts publics.</p>
+<nav><div class="wrap">
+  <b>Abdellah ABOU-BAKRE</b>
+  <ul>
+    <li><a href="#about">À propos</a></li>
+    <li><a href="#projets">Projets</a></li>
+    <li><a href="#parcours">Parcours</a></li>
+    <li><a href="#competences">Compétences</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+</div></nav>
 
-<h2>Modules et exercices (projets 1 à 5)</h2>
-<p>Ces cinq modules valident les fondamentaux du parcours avant les projets de mise en pratique. Aucun dépôt GitHub ni résultat chiffré n'y est associé : ils sont présentés par leur intitulé officiel et les compétences attendues, sans chiffre attribué.</p>
-<section class="project"><h3>1. Découvrez votre formation de Data Engineer · 13 h</h3><p>Cadrage du parcours, du rôle de Data Engineer et des compétences à acquérir.</p></section>
-<section class="project"><h3>2. Analysez les données de systèmes éducatifs · 30 h</h3><p>Exploration et analyse de jeux de données de systèmes éducatifs, lecture critique et restitution.</p></section>
-<section class="project"><h3>3. Entraînez-vous avec SQL et créez votre BDD · 30 h</h3><p>Requêtage SQL, conception et création d'une base de données relationnelle.</p></section>
-<section class="project"><h3>4. Auditez un environnement de données · 40 h</h3><p>Recensement des sources, des flux et des contrôles d'un environnement de données existant.</p></section>
-<section class="project"><h3>5. Maintenez et documentez un système de stockage des données sécurisé et performant · 40 h</h3><p>Maintenance, documentation, sécurité et performance d'un stockage de données.</p></section>
-
-<h2>Compétences démontrées</h2>
-<table><thead><tr><th>Compétence</th><th>Projets illustrant la compétence</th></tr></thead><tbody>
-<tr><td>Collecte, ingestion et qualité</td><td>Projet 6, Projet 8, Projet 10, Projet 11, Projet 12</td></tr>
-<tr><td>Modélisation relationnelle et NoSQL</td><td>Projet 6, Projet 7, NoSQL santé, Projet 8, SciEvent Manager</td></tr>
-<tr><td>Orchestration et pipelines reproductibles</td><td>Projet 8 (Airbyte/dbt), Projet 10 (Kestra), Projet 11 (CI)</td></tr>
-<tr><td>NLP, recherche sémantique et RAG</td><td>Projet 11, Projet 13 (conception MVP)</td></tr>
-<tr><td>Temps réel et streaming</td><td>InduTechData (Redpanda / PySpark)</td></tr>
-<tr><td>Déploiement cloud, conteneurs et API</td><td>Projet 6, InduTechData, SciEvent Manager, Projet 13 (cible AWS)</td></tr>
-<tr><td>Tests, sécurité et documentation</td><td>Projet 10, Projet 11, Projet 12, SciEvent Manager, Projet 13</td></tr>
-</tbody></table>
-
-<h2>Parcours OpenClassrooms</h2>
-
-<section class="project">
-<div class="meta"><span class="tag">Projet 6</span><span class="tag pub">Dépôt public</span></div>
-<h3>Anticipez les besoins en consommation de bâtiments</h3>
-<p><span class="label">Besoin :</span> estimer la consommation énergétique et les émissions GES de 1 653 bâtiments non résidentiels de Seattle à partir de caractéristiques structurelles, puis exposer la prédiction par API.</p>
-<p><span class="label">Outils :</span> Python, pandas, scikit-learn (7 régresseurs, validation croisée 5 folds), BentoML, Pydantic, Docker, Google Cloud Run.</p>
-<p><span class="label">Résultats observés :</span> sur le jeu de test (331 bâtiments), R² énergie <strong>0,665069</strong> (MAE 3 500 933 kBtu) et R² GES <strong>0,713933</strong> (MAE 92,08) ; variable dominante <code>PropertyGFATotal</code> (importance 0,4998 énergie).</p>
-<p class="reserve"><span class="label">Réserves :</span> <code>GridSearchCV</code> dégrade le modèle énergie en test (R² −0,49161) et n'est pas retenu ; déploiement Cloud Run documenté sans log archivé ; dépendances dans <code>bentofile.yaml</code> (<code>requirements.txt</code> vide).</p>
-<p><a href="https://github.com/AB-AbouBakre/oc-projet6-building-energy">Voir le dépôt</a></p>
+<section id="about"><div class="wrap"><div>
+  <h1>Abdellah ABOU-BAKRE</h1>
+  <div class="role">Data Engineer</div>
+  <p>Parcours Data Engineer chez OpenClassrooms, de l'analyse et du contrôle de données jusqu'à la conception d'un service RAG sourcé. Je construis des pipelines reproductibles et je distingue explicitement résultats mesurés, hypothèses et limites — des données métier jusqu'au budget.</p>
+  <ul class="facts"><li>13 projets du parcours</li><li>2 réalisations complémentaires</li><li>9 dépôts GitHub publics</li><li>Accès aux dépôts privés sur demande</li></ul>
+  <div class="links">
+    <a href="#projets">Voir les projets</a>
+    <a class="alt" href="https://github.com/AB-AbouBakre" target="_blank" rel="noopener">Profil GitHub</a>
+  </div>
+</div></div>
+<a class="down" href="#projets">Voir les projets<span aria-hidden="true">↓</span></a>
 </section>
 
-<section class="project">
-<div class="meta"><span class="tag">Mission NoSQL</span><span class="tag pub">Dépôt public</span></div>
-<h3>Migration de données médicales vers MongoDB</h3>
-<p><span class="label">Besoin :</span> migrer 55 500 lignes d'un CSV médical vers une base MongoDB dockerisée, contrôler la qualité et sécuriser l'accès.</p>
-<p><span class="label">Outils :</span> Python/pandas/pymongo, Docker Compose, MongoDB 6.0, 9 index, authentification par rôles, contrôles <code>EXPLAIN</code>.</p>
-<p><span class="label">Résultats documentés :</span> 55 500 lignes → 55 500 documents, 0 valeur manquante, 10 index avec <code>_id</code>, requêtes indexées inférieures à 25 ms sans <code>COLLSCAN</code>, environ 5 500 doublons potentiels signalés (~10 %).</p>
-<p class="reserve"><span class="label">Réserves :</span> temps de requêtes issus du README sans log brut archivé ; doublons métier identifiés mais non résolus.</p>
-<p><a href="https://github.com/AB-AbouBakre/oc-nosql-healthcare-mongodb">Voir le dépôt</a></p>
-</section>
+<section id="projets"><div class="wrap">
+  <h2>Projets</h2>
+  <p class="note">Cliquez sur une carte pour afficher le besoin métier, les outils, un résultat vérifié et sa réserve. Les fiches complètes sont dépliables plus bas.</p>
+  <div class="grid" id="grid"></div>
+</div></section>
 
-<section class="project">
-<div class="meta"><span class="tag">Projet 7</span><span class="tag pub">Dépôt public</span></div>
-<h3>Conception et analyse d'une base NoSQL (NosCités)</h3>
-<p><span class="label">Besoin :</span> analyser l'impact des locations de courte durée sur l'offre de logements à Paris et Lyon et concevoir une base MongoDB distribuée.</p>
-<p><span class="label">Outils :</span> MongoDB Server, <code>mongosh</code>, Compass, PyMongo, Polars, BI Connector, Tableau ; cluster local avec réplication et sharding.</p>
-<p><span class="label">Résultats observés :</span> 95 885 documents importés pour Paris, dont 76 747 disponibles (80,04 %) ; 89,41 % de logements entiers ; 25 hôtes avec plus de 100 annonces ; exports BI produits.</p>
-<p class="reserve"><span class="label">Réserves :</span> chiffres et exports sur Paris uniquement ; « 105 858 documents » est une estimation attendue pour Paris+Lyon, non un comptage observé ; réplication/sharding documenté sans sorties archivées.</p>
-<p><a href="https://github.com/AB-AbouBakre/Projet7-MongoDB-NoSQL">Voir le dépôt</a></p>
-</section>
+<section id="parcours" style="border-top:1px solid var(--line)"><div class="wrap">
+  <h2>Parcours complet (13 projets)</h2>
+  <p class="note">Intitulés officiels OpenClassrooms. Les modules 1 à 5 sont présentés sans chiffre attribué, en l'absence de dépôt ou de livrable chiffré associé.</p>
+  <table><thead><tr><th>N°</th><th>Intitulé officiel OpenClassrooms</th><th>Volume</th><th>État</th><th>Détail / dépôt</th></tr></thead><tbody>
+  <tr><td>1</td><td>Découvrez votre formation de Data Engineer</td><td>13 h</td><td>Approuvé</td><td>Module ci-dessous</td></tr>
+  <tr><td>2</td><td>Analysez les données de systèmes éducatifs</td><td>30 h</td><td>Approuvé</td><td>Module ci-dessous</td></tr>
+  <tr><td>3</td><td>Entraînez-vous avec SQL et créez votre BDD</td><td>30 h</td><td>Approuvé</td><td>Module ci-dessous</td></tr>
+  <tr><td>4</td><td>Auditez un environnement de données</td><td>40 h</td><td>Approuvé</td><td>Module ci-dessous</td></tr>
+  <tr><td>5</td><td>Maintenez et documentez un système de stockage des données sécurisé et performant</td><td>40 h</td><td>Approuvé</td><td>Module ci-dessous</td></tr>
+  <tr><td>6</td><td>Anticipez les besoins en consommation de bâtiments</td><td>50 h</td><td>Réalisé</td><td><a href="https://github.com/AB-AbouBakre/oc-projet6-building-energy" target="_blank" rel="noopener">Dépôt public</a></td></tr>
+  <tr><td>7</td><td>Concevez et analysez une base de données NoSQL</td><td>50 h</td><td>Réalisé</td><td><a href="https://github.com/AB-AbouBakre/Projet7-MongoDB-NoSQL" target="_blank" rel="noopener">Dépôt public</a></td></tr>
+  <tr><td>8</td><td>Construisez et testez une infrastructure de données</td><td>50 h</td><td>Réalisé</td><td><a href="https://github.com/AB-AbouBakre/projet8-greencoop-weather-data-infra" target="_blank" rel="noopener">Dépôt public</a></td></tr>
+  <tr><td>9</td><td>Modélisez une infrastructure dans le cloud</td><td>60 h</td><td>Réalisé</td><td><a href="https://github.com/AB-AbouBakre/projet-cloud-indutechdata" target="_blank" rel="noopener">Dépôt public</a></td></tr>
+  <tr><td>10</td><td>Mettez en place un pipeline d'orchestration des flux</td><td>70 h</td><td>Réalisé</td><td>Dépôt privé sur demande</td></tr>
+  <tr><td>11</td><td>Concevez et déployez un système RAG</td><td>50 h</td><td>Réalisé</td><td>Dépôt privé sur demande</td></tr>
+  <tr><td>12</td><td>Gérez un projet d'infrastructure</td><td>70 h</td><td>Réalisé</td><td>Dépôt privé sur demande</td></tr>
+  <tr><td>13</td><td>Passez votre système IA du POC au MVP et réalisez votre portfolio de Data Engineer</td><td>50 h</td><td>Livrables remis, soutenance programmée</td><td><a href="https://github.com/AB-AbouBakre/portfolio-data-engineer" target="_blank" rel="noopener">Portfolio</a></td></tr>
+  </tbody></table>
+  <p class="note" style="margin:16px 0 0">Mission NoSQL santé (« Migrez des données médicales à l'aide du NoSQL ») et deux réalisations complémentaires sont documentées ci-dessus, avec leurs dépôts publics.</p>
 
-<section class="project">
-<div class="meta"><span class="tag">Projet 8</span><span class="tag pub">Dépôt public</span></div>
-<h3>Projet 8 — Construisez et testez une infrastructure de données : GreenAndCoop</h3>
-<p><span class="label">Besoin :</span> centraliser, transformer et contrôler des données météo multi-sources pour alimenter les modèles de prévision de consommation électrique.</p>
-<p><span class="label">Outils :</span> Airbyte, PostgreSQL (<code>raw</code>, <code>analytics</code>), dbt Core, DBT Docs, Docker.</p>
-<p><span class="label">Résultats documentés :</span> 3 sources, 6 stations dimensionnelles, 1 719 observations standardisées, <code>dbt test</code> : <strong>18 PASS / 0 WARN / 0 ERROR</strong>.</p>
-<p class="reserve"><span class="label">Réserves :</span> résultats consignés en notes Markdown sans log brut <code>dbt run/test</code> archivé ; README partiellement inachevé.</p>
-<p><a href="https://github.com/AB-AbouBakre/projet8-greencoop-weather-data-infra">Voir le dépôt</a></p>
-</section>
+  <h2 style="margin-top:44px">Modules et exercices (projets 1 à 5)</h2>
+  <div class="modules">
+    <article><small>Projet 1 · 13 h</small><h3>Découvrez votre formation de Data Engineer</h3><p>Cadrage du parcours, du rôle de Data Engineer et des compétences à acquérir.</p></article>
+    <article><small>Projet 2 · 30 h</small><h3>Analysez les données de systèmes éducatifs</h3><p>Exploration et analyse de jeux de données de systèmes éducatifs, lecture critique et restitution.</p></article>
+    <article><small>Projet 3 · 30 h</small><h3>Entraînez-vous avec SQL et créez votre BDD</h3><p>Requêtage SQL, conception et création d'une base de données relationnelle.</p></article>
+    <article><small>Projet 4 · 40 h</small><h3>Auditez un environnement de données</h3><p>Recensement des sources, des flux et des contrôles d'un environnement de données existant.</p></article>
+    <article><small>Projet 5 · 40 h</small><h3>Maintenez et documentez un système de stockage des données sécurisé et performant</h3><p>Maintenance, documentation, sécurité et performance d'un stockage de données.</p></article>
+  </div>
+</div></section>
 
-<section class="project">
-<div class="meta"><span class="tag">Projet 9</span><span class="tag pub">Dépôt public</span></div>
-<h3>Modélisez une infrastructure dans le cloud : InduTechData</h3>
-<p><span class="label">Besoin :</span> moderniser le SI InduTechData sans rompre l'on-premise et démontrer un pipeline de tickets clients en temps réel.</p>
-<p><span class="label">Outils :</span> modélisation on-premise / AWS ; producteur Python, Redpanda (topic <code>client_tickets</code>), PySpark Structured Streaming, export Parquet Snappy, Docker Compose.</p>
-<p><span class="label">Résultats documentés :</span> 20 tickets générés par exécution, 1 broker / 1 partition, 10 points de checklist validés sur 11.</p>
-<p class="reserve"><span class="label">Réserves :</span> POC local sans TLS ni authentification, sans débit ni latence mesurés ; « 50 Go/mois » est une hypothèse de l'énoncé ; aucun déploiement AWS effectué.</p>
-<p><a href="https://github.com/AB-AbouBakre/projet-cloud-indutechdata">Voir le dépôt</a></p>
-</section>
+<section id="competences" style="border-top:1px solid var(--line)"><div class="wrap">
+  <h2>Compétences démontrées</h2>
+  <table><thead><tr><th>Compétence</th><th>Projets illustrant la compétence</th></tr></thead><tbody>
+  <tr><td><b>Collecte, ingestion et qualité</b></td><td>Projet 6, Projet 8, Projet 10, Projet 11, Projet 12</td></tr>
+  <tr><td><b>Modélisation relationnelle et NoSQL</b></td><td>Projet 6, Projet 7, NoSQL santé, Projet 8, SciEvent Manager</td></tr>
+  <tr><td><b>Orchestration et pipelines reproductibles</b></td><td>Projet 8 (Airbyte/dbt), Projet 10 (Kestra), Projet 11 (CI GitHub Actions)</td></tr>
+  <tr><td><b>NLP, recherche sémantique et RAG</b></td><td>Projet 11, Projet 13 (conception MVP)</td></tr>
+  <tr><td><b>Temps réel et streaming</b></td><td>Projet 9 InduTechData (Redpanda / PySpark)</td></tr>
+  <tr><td><b>Déploiement cloud, conteneurs et API</b></td><td>Projet 6 (BentoML), Projet 9, SciEvent Manager, Projet 13 (cible AWS)</td></tr>
+  <tr><td><b>Tests, sécurité et documentation</b></td><td>Projet 10, Projet 11, Projet 12, SciEvent Manager, Projet 13</td></tr>
+  </tbody></table>
+</div></section>
 
-<section class="project">
-<div class="meta"><span class="tag">Projet 10</span><span class="tag priv">Dépôt privé</span></div>
-<h3>Projet 10 — Mettez en place un pipeline d'orchestration des flux : BottleNeck</h3>
-<p><span class="label">Besoin :</span> rapprocher les exports ERP, liaison et Web d'un marchand de vin, calculer son chiffre d'affaires et produire les extractions vins premium et ordinaires avec contrôles bloquants.</p>
-<p><span class="label">Outils :</span> Kestra (3 branches parallèles en DuckDB), Python, SQL, z-score (<code>ddof=0</code>, seuil &gt; 2), Docker, alertes webhook.</p>
-<p><span class="label">Résultats vérifiés :</span> 714 produits rapprochés, compteur de ventes <strong>70 568,60 €</strong>, 30 vins premium, 684 vins ordinaires ; séquentielle 17 tâches / 2 min 13,29 s, parallèle 30 tâches / 2 min 43,87 s à exports identiques ; test d'échec bloquant rejoué en local.</p>
-<p class="reserve"><span class="label">Réserves :</span> durées observées sur un poste, pas un benchmark contrôlé ; parallèle plus lente sur ce petit jeu ; montant = compteur de ventes fourni, pas un CA mensuel ; <code>data/raw</code> non versionné.</p>
-<p><a href="https://github.com/AB-AbouBakre/bottleneck-kestra-pipeline">Voir le dépôt (accès sur demande)</a></p>
-</section>
+<section id="details" style="border-top:1px solid var(--line)"><div class="wrap">
+  <h2>Fiches vérifiées</h2>
+  <p class="note">Sources, périmètre des mesures et réserves conservés pour chaque projet.</p>
 
-<section class="project">
-<div class="meta"><span class="tag">Projet 11</span><span class="tag priv">Dépôt privé</span></div>
-<h3>Puls-Events : assistant culturel en Bretagne (RAG)</h3>
-<p><span class="label">Besoin :</span> recommander des événements culturels bretons avec des sources consultables et des filtres de ville, période et type.</p>
-<p><span class="label">Outils :</span> OpenAgenda, LangChain, Mistral (<code>mistral-embed</code> 1 024 dimensions), FAISS <code>IndexFlatIP</code>, Streamlit, <code>unittest</code>, GitHub Actions.</p>
-<p><span class="label">Résultats vérifiés :</span> 18 937 fiches candidates → <strong>4 678 événements</strong> et <strong>7 525 blocs/vecteurs</strong> ; <strong>172 tests unitaires réussis</strong> (rejoués le 01/01/2027 sur le dépôt GitHub, sans appel Mistral) ; 20 questions annotées ; rapport 8 pages et présentation 12 diapositives.</p>
-<p><span class="label">Valeur :</span> faciliter la découverte culturelle par des réponses sourcées et des filtres explicites ; gain de temps utilisateur non mesuré.</p>
-<p class="reserve"><span class="label">Réserves :</span> v4 (17/17 exécutions) et 5 retests v5 conservés comme archives avec relecture qualitative partielle (12 satisfaisants / 5 partiels en v4) ; pas de score global de la version actuelle ; 53 séances à la borne inclusive du 11/12/2025 ; fonctionnement vérifié en local, machine vierge non vérifiée.</p>
-<p><a href="https://github.com/AB-AbouBakre/projet11-puls-events-rag">Voir le dépôt (accès sur demande)</a></p>
-</section>
+  <details class="detail" id="p6"><summary>Projet 6 — Anticipez les besoins en consommation de bâtiments</summary><div class="body">
+  <p><span class="label">Besoin :</span> estimer la consommation énergétique et les émissions GES de 1 653 bâtiments non résidentiels de Seattle à partir de caractéristiques structurelles, puis exposer la prédiction par API.</p>
+  <p><span class="label">Outils :</span> Python, pandas, scikit-learn (7 régresseurs, validation croisée 5 folds), BentoML, Pydantic, Docker, Google Cloud Run.</p>
+  <p><span class="label">Résultats observés :</span> sur le jeu de test (331 bâtiments), R² énergie <strong>0,665069</strong> (MAE 3 500 933 kBtu) et R² GES <strong>0,713933</strong> (MAE 92,08) ; variable dominante <code>PropertyGFATotal</code> (importance 0,4998 énergie).</p>
+  <p class="reserve"><span class="label">Réserves :</span> <code>GridSearchCV</code> dégrade le modèle énergie en test (R² −0,49161) et n'est pas retenu ; déploiement Cloud Run documenté sans log archivé ; dépendances dans <code>bentofile.yaml</code> (<code>requirements.txt</code> vide).</p>
+  <p><a href="https://github.com/AB-AbouBakre/oc-projet6-building-energy" target="_blank" rel="noopener">Voir le dépôt public →</a></p></div></details>
 
-<section class="project">
-<div class="meta"><span class="tag">Projet 12</span><span class="tag priv">Dépôt privé</span></div>
-<h3>Projet 12 — Gérez un projet d'infrastructure : Sport Data Solution (option B)</h3>
-<p><span class="label">Besoin :</span> simuler, contrôler et valoriser les pratiques sportives des salariés dans le cadre des avantages sportifs.</p>
-<p><span class="label">Outils :</span> Python (<code>sport_poc</code>), PostgreSQL, Jupyter, Google Routes API, Slack webhooks, Streamlit, exports Power BI, worker planifié, <code>unittest</code>.</p>
-<p><span class="label">Résultats documentés (recette locale du 30/12/2026) :</span> 161 salariés / 161 déclarations, 0 ID orphelin, 9 tests unitaires réussis ; 158 nouveaux contrôles de distance et 0 erreur API ; 3 517 activités comptabilisées ; scenarios de coût de 68 480,50 € à 241 475,50 €.</p>
-<p class="reserve"><span class="label">Réserves :</span> activités simulées y compris en mode <code>GOOGLE_MAPS</code> ; coût bien-être indicatif, pas un coût marginal ; fichiers RH et secrets absents du dépôt.</p>
-<p><a href="https://github.com/AB-AbouBakre/sport-data-solution-option-b">Voir le dépôt (accès sur demande)</a></p>
-</section>
+  <details class="detail" id="nosql"><summary>Mission NoSQL — Migration de données médicales vers MongoDB</summary><div class="body">
+  <p><span class="label">Besoin :</span> migrer 55 500 lignes d'un CSV médical vers une base MongoDB dockerisée, contrôler la qualité et sécuriser l'accès.</p>
+  <p><span class="label">Outils :</span> Python/pandas/pymongo, Docker Compose, MongoDB 6.0, 9 index, authentification par rôles, contrôles <code>EXPLAIN</code>.</p>
+  <p><span class="label">Résultats documentés :</span> 55 500 lignes → 55 500 documents, 0 valeur manquante, 10 index avec <code>_id</code>, requêtes indexées inférieures à 25 ms sans <code>COLLSCAN</code>, environ 5 500 doublons potentiels signalés (~10 %).</p>
+  <p class="reserve"><span class="label">Réserves :</span> temps de requêtes issus du README sans log brut archivé ; doublons métier identifiés mais non résolus.</p>
+  <p><a href="https://github.com/AB-AbouBakre/oc-nosql-healthcare-mongodb" target="_blank" rel="noopener">Voir le dépôt public →</a></p></div></details>
 
-<section class="project">
-<div class="meta"><span class="tag">Projet 13</span><span class="tag">Étude de design</span></div>
-<h3>Projet 13 — Passez votre système IA du POC au MVP et réalisez votre portfolio</h3>
-<p><span class="label">Besoin :</span> faire évoluer le POC RAG vers un service multi-utilisateur avec mémoire conversationnelle, contexte géographique, recherche web et monitoring.</p>
-<p><span class="label">Travail et livrables :</span> analyse des besoins, architecture cible AWS Paris (ECS/Fargate, ALB, Cognito, RDS PostgreSQL/pgvector/PostGIS, S3, EventBridge, CloudWatch), macro backlog priorisé, plan sur 10 semaines, estimation build/OPEX paramétrable, registre de risques, grille de recette et support de soutenance.</p>
-<p><span class="label">Résultat :</span> étude de design et outils de pilotage livrés ; déploiement, mesures de performance et recette du MVP restent à réaliser. Les hypothèses de budget et de charge sont modifiables dans le classeur.</p>
-<p><span class="label">Compétences :</span> cadrage, conception cloud, estimation des coûts, gestion des risques, préparation de recette.</p>
-</section>
+  <details class="detail" id="p7"><summary>Projet 7 — Concevez et analysez une base de données NoSQL (NosCités)</summary><div class="body">
+  <p><span class="label">Besoin :</span> analyser l'impact des locations de courte durée sur l'offre de logements à Paris et Lyon et concevoir une base MongoDB distribuée.</p>
+  <p><span class="label">Outils :</span> MongoDB Server, <code>mongosh</code>, Compass, PyMongo, Polars, BI Connector, Tableau ; cluster local avec réplication et sharding.</p>
+  <p><span class="label">Résultats observés :</span> 95 885 documents importés pour Paris, dont 76 747 disponibles (80,04 %) ; 89,41 % de logements entiers ; 25 hôtes avec plus de 100 annonces ; exports BI produits.</p>
+  <p class="reserve"><span class="label">Réserves :</span> chiffres et exports sur Paris uniquement ; « 105 858 documents » est une estimation attendue pour Paris+Lyon, non un comptage observé ; réplication/sharding documenté sans sorties archivées.</p>
+  <p><a href="https://github.com/AB-AbouBakre/Projet7-MongoDB-NoSQL" target="_blank" rel="noopener">Voir le dépôt public →</a></p></div></details>
 
-<h2>Réalisations complémentaires</h2>
+  <details class="detail" id="p8"><summary>Projet 8 — Construisez et testez une infrastructure de données : GreenAndCoop</summary><div class="body">
+  <p><span class="label">Besoin :</span> centraliser, transformer et contrôler des données météo multi-sources pour alimenter les modèles de prévision de consommation électrique.</p>
+  <p><span class="label">Outils :</span> Airbyte, PostgreSQL (<code>raw</code>, <code>analytics</code>), dbt Core, DBT Docs, Docker.</p>
+  <p><span class="label">Résultats documentés :</span> 3 sources, 6 stations dimensionnelles, 1 719 observations standardisées, <code>dbt test</code> : <strong>18 PASS / 0 WARN / 0 ERROR</strong>.</p>
+  <p class="reserve"><span class="label">Réserves :</span> résultats consignés en notes Markdown sans log brut <code>dbt run/test</code> archivé ; README partiellement inachevé.</p>
+  <p><a href="https://github.com/AB-AbouBakre/projet8-greencoop-weather-data-infra" target="_blank" rel="noopener">Voir le dépôt public →</a></p></div></details>
 
-<section class="project">
-<div class="meta"><span class="tag">Application indépendante</span><span class="tag priv">Dépôt privé</span></div>
-<h3>SciEvent Manager — gestion de manifestations scientifiques</h3>
-<p><span class="label">Besoin :</span> gérer en FR/EN inscriptions, paiements, reçus, attestations et présences avec isolation par institution.</p>
-<p><span class="label">Outils :</span> React, TypeScript, Vite, Supabase (Auth, PostgreSQL, RLS), Cloudflare Pages, Docker/nginx, PGlite.</p>
-<p><span class="label">Résultats vérifiés :</span> <strong>300 assertions RLS</strong> réussies sur PostgreSQL Supabase hébergé, 24 tests locaux <code>npm test</code>, 16 tables sous RLS sans privilèges <code>anon</code>, 3 migrations SQL, 6 rôles ; page de connexion publique vérifiée sur <a href="https://scievent-manager.pages.dev/">scievent-manager.pages.dev</a>.</p>
-<p class="reserve"><span class="label">Réserves :</span> données ICNMA2026 privées dans Supabase ; mode démo en <code>localStorage</code> non sécurisé (données fictives) ; recette navigateur Auth/PostgREST et restauration de sauvegarde restent à valider.</p>
-<p><a href="https://github.com/AB-AbouBakre/scievent-manager">Voir le dépôt (accès sur demande)</a></p>
-</section>
+  <details class="detail" id="p9"><summary>Projet 9 — Modélisez une infrastructure dans le cloud : InduTechData</summary><div class="body">
+  <p><span class="label">Besoin :</span> moderniser le SI InduTechData sans rompre l'on-premise et démontrer un pipeline de tickets clients en temps réel.</p>
+  <p><span class="label">Outils :</span> modélisation on-premise / AWS ; producteur Python, Redpanda (topic <code>client_tickets</code>), PySpark Structured Streaming, export Parquet Snappy, Docker Compose.</p>
+  <p><span class="label">Résultats documentés :</span> 20 tickets générés par exécution, 1 broker / 1 partition, 10 points de checklist validés sur 11.</p>
+  <p class="reserve"><span class="label">Réserves :</span> POC local sans TLS ni authentification, sans débit ni latence mesurés ; « 50 Go/mois » est une hypothèse de l'énoncé ; aucun déploiement AWS effectué.</p>
+  <p><a href="https://github.com/AB-AbouBakre/projet-cloud-indutechdata" target="_blank" rel="noopener">Voir le dépôt public →</a></p></div></details>
 
-<section class="project">
-<div class="meta"><span class="tag">Reproductibilité</span><span class="tag pub">Dépôt public</span></div>
-<h3>Case detection in a two-group epidemic model</h3>
-<p><span class="label">Besoin :</span> fournir données synthétiques et scripts reproduisant une étude d'identifiabilité et de stabilité de reconstruction.</p>
-<p><span class="label">Outils :</span> Python 3.13, <code>reproduction/multitime.py</code>, <code>reproduction/diagnostics.py</code>, paramètres et diagnostics JSON.</p>
-<p><span class="label">Résultats :</span> 48 directions de perturbation, graine <code>20261031</code>, <code>rho_reconstructed = 0,6</code>, <code>identity_defect = 0,0</code>, erreur affine maximale <code>8,92e-12</code>.</p>
-<p class="reserve"><span class="label">Réserves :</span> simulation numérique de recherche, pas un indicateur métier Data Engineering ; scripts distribués dans une archive ZIP, reproduction non relancée.</p>
-<p><a href="https://github.com/AB-AbouBakre/epidemic-detection-reproducibility">Voir le dépôt</a></p>
-</section>
+  <details class="detail" id="p10"><summary>Projet 10 — Mettez en place un pipeline d'orchestration des flux : BottleNeck</summary><div class="body">
+  <p><span class="label">Besoin :</span> rapprocher les exports ERP, liaison et Web d'un marchand de vin, calculer son chiffre d'affaires et produire les extractions vins premium et ordinaires avec contrôles bloquants.</p>
+  <p><span class="label">Outils :</span> Kestra (3 branches parallèles en DuckDB), Python, SQL, z-score (<code>ddof=0</code>, seuil &gt; 2), Docker, alertes webhook.</p>
+  <p><span class="label">Résultats vérifiés :</span> 714 produits rapprochés, compteur de ventes <strong>70 568,60 €</strong>, 30 vins premium, 684 vins ordinaires ; séquentielle 17 tâches / 2 min 13,29 s, parallèle 30 tâches / 2 min 43,87 s à exports identiques ; test d'échec bloquant rejoué en local.</p>
+  <p class="reserve"><span class="label">Réserves :</span> durées observées sur un poste, pas un benchmark contrôlé ; parallèle plus lente sur ce petit jeu ; montant = compteur de ventes fourni, pas un CA mensuel ; <code>data/raw</code> non versionné.</p>
+  <p><a href="https://github.com/AB-AbouBakre/bottleneck-kestra-pipeline" target="_blank" rel="noopener">Voir le dépôt (accès sur demande) →</a></p></div></details>
 
-<h2>Valeur ajoutée et accès aux dépôts</h2>
-<p>La démarche suivie sur l'ensemble du parcours privilégie des pipelines reproductibles, des contrôles de qualité explicites et une distinction claire entre résultats mesurés et hypothèses : chaque projet documente ses sources, ses critères d'acceptation et les limites de ses mesures. Cette rigueur s'applique autant aux données métier qu'aux estimations budgétaires du Projet 13.</p>
-<p><span class="label">Accès au jury :</span> les dépôts publics sont directement consultables ; les quatre dépôts privés (<code>bottleneck-kestra-pipeline</code>, <code>projet11-puls-events-rag</code>, <code>sport-data-solution-option-b</code>, <code>scievent-manager</code>) et les livrables du Projet 13 sont partagés sur demande par ajout comme collaborateur sur le compte <a href="https://github.com/AB-AbouBakre">AB-AbouBakre</a>. Aucun secret ni jeu de données personnel n'est publié dans ce portfolio.</p>
+  <details class="detail" id="p11"><summary>Projet 11 — Concevez et déployez un système RAG : Puls-Events</summary><div class="body">
+  <p><span class="label">Besoin :</span> recommander des événements culturels bretons avec des sources consultables et des filtres de ville, période et type.</p>
+  <p><span class="label">Outils :</span> OpenAgenda, LangChain, Mistral (<code>mistral-embed</code> 1 024 dimensions), FAISS <code>IndexFlatIP</code>, Streamlit, <code>unittest</code>, GitHub Actions.</p>
+  <p><span class="label">Résultats vérifiés :</span> 18 937 fiches candidates → <strong>4 678 événements</strong> et <strong>7 525 blocs/vecteurs</strong> ; <strong>172 tests unitaires réussis</strong> (rejoués le 01/01/2027 sur le dépôt GitHub, sans appel Mistral) ; 20 questions annotées ; rapport 8 pages et présentation 12 diapositives.</p>
+  <p><span class="label">Valeur :</span> faciliter la découverte culturelle par des réponses sourcées et des filtres explicites ; gain de temps utilisateur non mesuré.</p>
+  <p class="reserve"><span class="label">Réserves :</span> v4 (17/17 exécutions) et 5 retests v5 conservés comme archives avec relecture qualitative partielle (12 satisfaisants / 5 partiels en v4) ; pas de score global de la version actuelle ; 53 séances à la borne inclusive du 11/12/2025 ; fonctionnement vérifié en local, machine vierge non vérifiée.</p>
+  <p><a href="https://github.com/AB-AbouBakre/projet11-puls-events-rag" target="_blank" rel="noopener">Voir le dépôt (accès sur demande) →</a></p></div></details>
 
-<footer>Abdellah ABOU-BAKRE · Portfolio Data Engineer · Version finale pour le dépôt du Projet 13 (décembre 2026)</footer>
-</main>
+  <details class="detail" id="p12"><summary>Projet 12 — Gérez un projet d'infrastructure : Sport Data Solution (option B)</summary><div class="body">
+  <p><span class="label">Besoin :</span> simuler, contrôler et valoriser les pratiques sportives des salariés dans le cadre des avantages sportifs.</p>
+  <p><span class="label">Outils :</span> Python (<code>sport_poc</code>), PostgreSQL, Jupyter, Google Routes API, Slack webhooks, Streamlit, exports Power BI, worker planifié, <code>unittest</code>.</p>
+  <p><span class="label">Résultats documentés (recette locale du 30/12/2026) :</span> 161 salariés / 161 déclarations, 0 ID orphelin, 9 tests unitaires réussis ; 158 nouveaux contrôles de distance et 0 erreur API ; 3 517 activités comptabilisées ; scenarios de coût de 68 480,50 € à 241 475,50 €.</p>
+  <p class="reserve"><span class="label">Réserves :</span> activités simulées y compris en mode <code>GOOGLE_MAPS</code> ; coût bien-être indicatif, pas un coût marginal ; fichiers RH et secrets absents du dépôt.</p>
+  <p><a href="https://github.com/AB-AbouBakre/sport-data-solution-option-b" target="_blank" rel="noopener">Voir le dépôt (accès sur demande) →</a></p></div></details>
+
+  <details class="detail" id="p13"><summary>Projet 13 — Passez votre système IA du POC au MVP et réalisez votre portfolio</summary><div class="body">
+  <p><span class="label">Besoin :</span> faire évoluer le POC RAG vers un service multi-utilisateur avec mémoire conversationnelle, contexte géographique, recherche web et monitoring.</p>
+  <p><span class="label">Travail et livrables :</span> analyse des besoins, architecture cible AWS Paris (ECS/Fargate, ALB, Cognito, RDS PostgreSQL/pgvector/PostGIS, S3, EventBridge, CloudWatch), macro backlog priorisé, plan sur 10 semaines, estimation build/OPEX paramétrable, registre de risques, grille de recette et support de soutenance.</p>
+  <p><span class="label">Résultat :</span> étude de design et outils de pilotage livrés ; déploiement, mesures de performance et recette du MVP restent à réaliser. Les hypothèses de budget et de charge sont modifiables dans le classeur.</p>
+  <p><span class="label">Compétences :</span> cadrage, conception cloud, estimation des coûts, gestion des risques, préparation de recette.</p>
+  <p><a href="https://github.com/AB-AbouBakre/portfolio-data-engineer" target="_blank" rel="noopener">Voir le dépôt du portfolio →</a></p></div></details>
+
+  <details class="detail" id="scievent"><summary>Réalisation — SciEvent Manager</summary><div class="body">
+  <p><span class="label">Besoin :</span> gérer en FR/EN inscriptions, paiements, reçus, attestations et présences de manifestations scientifiques avec isolation par institution.</p>
+  <p><span class="label">Outils :</span> React, TypeScript, Vite, Supabase (Auth, PostgreSQL, RLS), Cloudflare Pages, Docker/nginx, PGlite.</p>
+  <p><span class="label">Résultats vérifiés :</span> <strong>300 assertions RLS</strong> réussies sur PostgreSQL Supabase hébergé, 24 tests locaux <code>npm test</code>, 16 tables sous RLS sans privilèges <code>anon</code>, 3 migrations SQL, 6 rôles ; page de connexion publique vérifiée sur <a href="https://scievent-manager.pages.dev/" target="_blank" rel="noopener">scievent-manager.pages.dev</a>.</p>
+  <p class="reserve"><span class="label">Réserves :</span> données ICNMA2026 privées dans Supabase ; mode démo en <code>localStorage</code> non sécurisé (données fictives) ; recette navigateur Auth/PostgREST et restauration de sauvegarde restent à valider.</p>
+  <p><a href="https://github.com/AB-AbouBakre/scievent-manager" target="_blank" rel="noopener">Voir le dépôt (accès sur demande) →</a></p></div></details>
+
+  <details class="detail" id="epidemic"><summary>Réalisation — Case detection in a two-group epidemic model</summary><div class="body">
+  <p><span class="label">Besoin :</span> fournir données synthétiques et scripts reproduisant une étude d'identifiabilité et de stabilité de reconstruction.</p>
+  <p><span class="label">Outils :</span> Python 3.13, <code>reproduction/multitime.py</code>, <code>reproduction/diagnostics.py</code>, paramètres et diagnostics JSON.</p>
+  <p><span class="label">Résultats :</span> 48 directions de perturbation, graine <code>20261031</code>, <code>rho_reconstructed = 0,6</code>, <code>identity_defect = 0,0</code>, erreur affine maximale <code>8,92e-12</code>.</p>
+  <p class="reserve"><span class="label">Réserves :</span> simulation numérique de recherche, pas un indicateur métier Data Engineering ; scripts distribués dans une archive ZIP, reproduction non relancée.</p>
+  <p><a href="https://github.com/AB-AbouBakre/epidemic-detection-reproducibility" target="_blank" rel="noopener">Voir le dépôt public →</a></p></div></details>
+</div></section>
+
+<section id="formations"><div class="wrap">
+  <h2>Formations</h2>
+  <div class="forma" style="margin-top:22px">
+    <article><div class="logo" aria-hidden="true">OC</div><div>
+      <h3><a href="https://openclassrooms.com/fr/paths/1039-data-engineer" target="_blank" rel="noopener">Data Engineer</a></h3>
+      <div class="when">Formation en ligne OpenClassrooms, 2026</div>
+      <p>13 projets : modules 1 à 5 validés, projets 6 à 13 réalisés, soutenance du projet 13 programmée.</p>
+    </div></article>
+    <article><div class="logo" aria-hidden="true">{ }</div><div>
+      <h3>Démarche et outils</h3>
+      <div class="when">Pipelines, contrôles et cloud</div>
+      <p>Python, SQL, MongoDB, PostgreSQL, Airbyte, dbt, Kestra, Docker, AWS, Mistral, FAISS, tests automatisés.</p>
+    </div></article>
+  </div>
+</div></section>
+
+<section id="contact"><div class="wrap">
+  <h2>Contact</h2>
+  <p>Le code public est consultable directement sur GitHub. Les quatre dépôts privés cités (<code>bottleneck-kestra-pipeline</code>, <code>projet11-puls-events-rag</code>, <code>sport-data-solution-option-b</code>, <code>scievent-manager</code>) et les livrables du Projet 13 sont partagés sur demande par ajout comme collaborateur. Aucun secret ni jeu de données personnel n'est publié.</p>
+  <div class="links">
+    <a href="https://github.com/AB-AbouBakre" target="_blank" rel="noopener">Profil GitHub</a>
+    <a class="alt" href="https://github.com/AB-AbouBakre/portfolio-data-engineer" target="_blank" rel="noopener">Dépôt du portfolio</a>
+  </div>
+</div></section>
+<footer><div class="wrap">Abdellah ABOU-BAKRE · Portfolio Data Engineer · Version finale pour le dépôt du Projet 13 (décembre 2026)</div></footer>
+
+<script>
+{
+  const G = 'https://github.com/AB-AbouBakre/';
+  const projects = [
+    {n:6, label:'Projet 6', title:'Prédiction de la consommation des bâtiments',
+     tagline:'Estimer énergie et GES de 1 653 bâtiments de Seattle et exposer la prédiction par API.',
+     need:'Prédire la consommation énergétique et les émissions GES de bâtiments non résidentiels à partir de caractéristiques structurelles.',
+     tools:'Python, scikit-learn, BentoML, Docker, Google Cloud Run',
+     result:'R² test 0,665069 (énergie) et 0,713933 (GES) sur 331 bâtiments.',
+     reserve:'GridSearchCV dégrade l’énergie en test ; déploiement Cloud Run sans log archivé.',
+     vis:'public', url:G+'oc-projet6-building-energy', detail:'p6',
+     icon:'<path d="M8 42V10h18v32M26 20h12v22M4 42h40"/><path d="M13 16h3M18 16h3M13 23h3M18 23h3M13 30h3M18 30h3"/><path d="m33 25-3 6h5l-3 6"/>'},
+    {n:'NS', label:'Mission NoSQL', title:'Migration de données médicales vers MongoDB',
+     tagline:'Migrer 55 500 lignes, contrôler la qualité et sécuriser l’accès.',
+     need:'Migrer un CSV médical vers MongoDB dockerisé avec contrôle qualité, indexation et authentification par rôles.',
+     tools:'Python, pandas, pymongo, Docker Compose, MongoDB 6.0, EXPLAIN',
+     result:'55 500 lignes → 55 500 documents, 0 valeur manquante, requêtes indexées < 25 ms sans COLLSCAN.',
+     reserve:'Temps issus du README sans log archivé ; ~5 500 doublons potentiels non résolus.',
+     vis:'public', url:G+'oc-nosql-healthcare-mongodb', detail:'nosql',
+     icon:'<ellipse cx="20" cy="10" rx="12" ry="4"/><path d="M8 10v24c0 2 5 4 12 4M32 10v10"/><path d="M8 22c0 2 5 4 12 4"/><rect x="28" y="30" width="14" height="12" rx="2"/><path d="M31 30v-4a4 4 0 0 1 8 0v4"/>'},
+    {n:7, label:'Projet 7', title:'Conception et analyse d’une base NoSQL (NosCités)',
+     tagline:'Analyser les locations courte durée et concevoir une base MongoDB distribuée.',
+     need:'Mesurer l’effet des locations de courte durée sur l’offre de logements et concevoir un cluster MongoDB.',
+     tools:'MongoDB, mongosh, Compass, PyMongo, Polars, BI Connector, Tableau',
+     result:'95 885 documents importés pour Paris, dont 76 747 disponibles (80,04 %) ; exports BI.',
+     reserve:'Chiffres sur Paris uniquement ; 105 858 documents est une estimation attendue, pas un comptage.',
+     vis:'public', url:G+'Projet7-MongoDB-NoSQL', detail:'p7',
+     icon:'<path d="M14 6h14l8 8v22H14z"/><path d="M28 6v8h8"/><path d="M8 12v30h22"/><path d="M20 22c-2 0-2 2-2 3s-1 2-2 2c1 0 2 1 2 2s0 3 2 3M28 22c2 0 2 2 2 3s1 2 2 2c-1 0-2 1-2 2s0 3-2 3"/>'},
+    {n:8, label:'Projet 8', title:'GreenAndCoop — Infrastructure de données météo',
+     tagline:'Centraliser, transformer et contrôler des données météo multi-sources.',
+     need:'Alimenter les modèles de prévision de consommation électrique avec des données météo fiables.',
+     tools:'Airbyte, PostgreSQL, dbt Core, DBT Docs, Docker',
+     result:'3 sources, 6 stations, 1 719 observations ; dbt test : 18 PASS / 0 WARN / 0 ERROR.',
+     reserve:'Résultats en notes Markdown sans log brut dbt archivé ; README partiellement inachevé.',
+     vis:'public', url:G+'projet8-greencoop-weather-data-infra', detail:'p8',
+     icon:'<rect x="4" y="8" width="12" height="9" rx="2"/><rect x="4" y="31" width="12" height="9" rx="2"/><path d="M16 12h6v24h-6M22 24h6"/><ellipse cx="37" cy="17" rx="7" ry="3"/><path d="M30 17v14c0 2 3 3 7 3s7-1 7-3V17"/>'},
+    {n:9, label:'Projet 9', title:'InduTechData — Architecture hybride et POC temps réel',
+     tagline:'Moderniser le SI sans rompre l’on-premise et démontrer un flux temps réel.',
+     need:'Modéliser une architecture cloud hybride et prouver un pipeline de tickets clients en temps réel.',
+     tools:'AWS (modélisation), Redpanda, PySpark Structured Streaming, Python, Parquet, Docker',
+     result:'20 tickets générés, 1 broker / 1 partition, 10 points de checklist validés sur 11.',
+     reserve:'POC local sans TLS ni auth, sans débit mesuré ; « 50 Go/mois » est une hypothèse ; pas de déploiement AWS.',
+     vis:'public', url:G+'projet-cloud-indutechdata', detail:'p9',
+     icon:'<path d="M14 36h22a9 9 0 0 0 0-18 12 12 0 0 0-23-2A10 10 0 0 0 14 36z"/><path d="M18 42h12M24 36v6"/>'},
+    {n:10, label:'Projet 10', title:'BottleNeck — Pipeline orchestré avec Kestra',
+     tagline:'Rapprocher ERP, liaison et Web avec contrôles bloquants.',
+     need:'Calculer le chiffre d’affaires d’un marchand de vin et produire les extractions premium et ordinaires.',
+     tools:'Kestra, DuckDB, Python, SQL, Docker, z-score',
+     result:'714 produits rapprochés, 70 568,60 € de compteur de ventes, 30 premium / 684 ordinaires.',
+     reserve:'Durées sur un poste, pas un benchmark ; parallèle plus lente sur ce petit jeu ; data/raw non versionné.',
+     vis:'priv', url:G+'bottleneck-kestra-pipeline', detail:'p10',
+     icon:'<circle cx="10" cy="24" r="5"/><circle cx="38" cy="10" r="5"/><circle cx="38" cy="38" r="5"/><circle cx="24" cy="24" r="3"/><path d="M15 24h6M27 22l7-9M27 26l7 9"/>'},
+    {n:11, label:'Projet 11', title:'Puls-Events — Assistant culturel RAG',
+     tagline:'Recommander des sorties en Bretagne avec des sources vérifiables.',
+     need:'Proposer des événements culturels sourcés et filtrés par ville, période et type.',
+     tools:'OpenAgenda, LangChain, Mistral (1 024 dims), FAISS IndexFlatIP, Streamlit, unittest, CI',
+     result:'18 937 fiches → 4 678 événements, 7 525 vecteurs ; 172 tests unitaires rejoués le 01/01/2027.',
+     reserve:'v4/v5 = archives, pas un score global ; fonctionnement vérifié en local, machine vierge non vérifiée.',
+     vis:'priv', url:G+'projet11-puls-events-rag', detail:'p11',
+     icon:'<path d="M6 10h28v20H16l-8 7v-7H6z"/><path d="M13 18h14M13 23h9"/><path d="M40 4v8M36 8h8M42 22v6M39 25h6"/>'},
+    {n:12, label:'Projet 12', title:'Sport Data Solution — Avantages sportifs',
+     tagline:'Simuler, contrôler et valoriser les pratiques sportives des salariés.',
+     need:'Contrôler les déclarations d’activité et estimer l’impact financier d’un dispositif sportif.',
+     tools:'Python, PostgreSQL, Google Routes API, Slack webhooks, Streamlit, Power BI, unittest',
+     result:'161 salariés, 0 ID orphelin, 9 tests réussis, 3 517 activités ; scenarios 68 480,50 € à 241 475,50 €.',
+     reserve:'Activités simulées y compris en mode GOOGLE_MAPS ; coût bien-être indicatif.',
+     vis:'priv', url:G+'sport-data-solution-option-b', detail:'p12',
+     icon:'<rect x="4" y="8" width="40" height="26" rx="3"/><path d="M16 42h16M24 34v8"/><path d="M9 22h7l3-7 5 14 4-9 3 2h8"/>'},
+    {n:13, label:'Projet 13', title:'Du POC au MVP — Conception AWS',
+     tagline:'Concevoir le passage à l’échelle et outiller le pilotage du MVP.',
+     need:'Faire évoluer le POC RAG vers un service multi-utilisateur avec mémoire, géographie, web et monitoring.',
+     tools:'AWS Paris (ECS/Fargate, Cognito, RDS pgvector/PostGIS, S3), backlog, planning, budget paramétrable',
+     result:'Étude de design, backlog, plan 10 semaines, build 31 797,50 € HT, OPEX 202,41 € / 1 522,41 €.',
+     reserve:'Aucun déploiement ni mesure de production : hypothèses à valider avec Jérémy.',
+     vis:'design', url:'https://github.com/AB-AbouBakre/portfolio-data-engineer', detail:'p13',
+     icon:'<path d="M24 4c8 6 10 16 7 26H17C14 20 16 10 24 4z"/><circle cx="24" cy="17" r="3"/><path d="M17 30l-6 6 1-9M31 30l6 6-1-9M21 34l3 8 3-8"/>'},
+    {n:'SE', label:'Réalisation', title:'SciEvent Manager',
+     tagline:'Gérer inscriptions et présences scientifiques avec isolation par institution.',
+     need:'Piloter en FR/EN inscriptions, paiements, reçus, attestations et présences avec rôles.',
+     tools:'React, TypeScript, Supabase (RLS), Cloudflare Pages, Docker, PGlite',
+     result:'300 assertions RLS réussies, 24 tests locaux, 16 tables sous RLS ; frontend public vérifié.',
+     reserve:'Dépôt privé ; mode démo localStorage non sécurisé ; recette navigateur complète à valider.',
+     vis:'priv', url:G+'scievent-manager', detail:'scievent', ext:'https://scievent-manager.pages.dev/', extLabel:'Voir l’application',
+     icon:'<rect x="6" y="10" width="36" height="30" rx="3"/><path d="M6 18h36M14 26h12M14 32h20"/><circle cx="34" cy="28" r="4"/>'},
+    {n:'EP', label:'Réalisation', title:'Reproductibilité épidémiologique',
+     tagline:'Reproduire une étude d’identifiabilité sur modèle à deux groupes.',
+     need:'Fournir données synthétiques et scripts reproduisant les résultats numériques de l’étude.',
+     tools:'Python 3.13, reproduction/multitime.py, reproduction/diagnostics.py, JSON',
+     result:'48 directions de perturbation, rho_reconstructed = 0,6, identity_defect = 0,0.',
+     reserve:'Simulation synthétique de recherche, pas un indicateur métier ; reproduction non relancée.',
+     vis:'public', url:G+'epidemic-detection-reproducibility', detail:'epidemic',
+     icon:'<path d="M6 36h36"/><path d="M8 32c4-14 8-18 11-18s4 18 7 18 4-24 8-24 4 20 6 24"/><circle cx="19" cy="14" r="2"/><circle cx="34" cy="8" r="2"/>'}
+  ];
+  const tints=['var(--main)','var(--accent)','var(--cyan)'];
+  const esc=s=>String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;');
+  const badge= p => p.vis==='public' ? '<span class="badge pub">Dépôt public</span>'
+                  : p.vis==='priv' ? '<span class="badge priv">Dépôt privé · sur demande</span>'
+                  : '<span class="badge">Étude de design</span>';
+  const linkLabel = p => p.vis==='public' ? 'Voir sur GitHub'
+                    : p.vis==='priv' ? 'Dépôt (accès sur demande)' : 'Dépôt du portfolio';
+
+  const grid=document.getElementById('grid');
+  grid.innerHTML=projects.map((p,i)=>`
+    <div class="card" id="carte-${p.detail}">
+      <div class="inner">
+        <button class="face front" aria-label="Voir le détail de ${esc(p.title)}">
+          <span class="pic" style="color:${tints[i%3]}" aria-hidden="true"><svg viewBox="0 0 48 48">${p.icon}</svg></span>
+          <h3><small class="tag">${esc(p.label)}</small>${esc(p.title)}</h3>
+          <p class="tagline">${esc(p.tagline)}</p>
+          <span class="more">Voir le détail →</span>
+        </button>
+        <div class="face back">
+          <h3><small class="tag">${esc(p.label)}</small>${esc(p.title)}</h3>
+          <div class="badges">${badge(p)}</div>
+          <p><b>Besoin :</b> ${esc(p.need)}</p>
+          <p><b>Outils :</b> ${esc(p.tools)}</p>
+          <p><b>Résultat :</b> ${esc(p.result)}</p>
+          <p class="reserve"><b>Réserve :</b> ${esc(p.reserve)}</p>
+          <div class="row">
+            <a href="${p.url}" target="_blank" rel="noopener">${linkLabel(p)}</a>
+            ${p.ext ? `<a href="${p.ext}" target="_blank" rel="noopener">${esc(p.extLabel)}</a>` : ''}
+            <a href="#${p.detail}" class="close-full">Fiche complète</a>
+            <button class="close" aria-label="Retour à la carte">Retour</button>
+          </div>
+        </div>
+      </div>
+    </div>`).join('');
+
+  grid.addEventListener('click',e=>{
+    const card=e.target.closest('.card');
+    if(!card) return;
+    if(e.target.closest('.front')) card.classList.add('open');
+    if(e.target.closest('.close')){
+      card.classList.remove('open');
+      const front=card.querySelector('.front');
+      if(front) front.focus();
+    }
+    if(e.target.closest('.close-full')) card.classList.remove('open');
+  });
+  document.addEventListener('keydown',e=>{
+    if(e.key==='Escape') document.querySelectorAll('.card.open').forEach(c=>{
+      c.classList.remove('open'); const f=c.querySelector('.front'); if(f) f.focus();
+    });
+  });
+}
+</script>
 </body>
 </html>

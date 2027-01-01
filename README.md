@@ -1,6 +1,8 @@
-# Abdellah ABOU-BAKRE — Portfolio Data Engineer
+# Abdellah ABOU-BAKRE — Data Engineer
 
-Portfolio professionnel du parcours Data Engineer OpenClassrooms : les 13 projets du parcours (modules, projets 6 à 13) et deux réalisations complémentaires, complété pour le dépôt final du Projet 13 (décembre 2026).
+Parcours Data Engineer chez OpenClassrooms, de l'analyse et du contrôle de données jusqu'à la conception d'un service RAG sourcé. Je construis des pipelines reproductibles et je distingue explicitement résultats mesurés, hypothèses et limites — des données métier jusqu'au budget.
+
+Portfolio professionnel : les 13 projets du parcours (modules 1 à 5 et projets 6 à 13) et deux réalisations complémentaires, complété pour le dépôt final du Projet 13 (décembre 2026).
 
 - **Dépôt GitHub :** https://github.com/AB-AbouBakre/portfolio-data-engineer
 - **Page de présentation (GitHub Pages) :** https://ab-aboubakre.github.io/portfolio-data-engineer/
@@ -39,6 +41,24 @@ Ces cinq modules valident les fondamentaux du parcours avant les projets de mise
 3. **Entraînez-vous avec SQL et créez votre BDD** (30 h) — requêtage SQL, conception et création d'une base de données relationnelle.
 4. **Auditez un environnement de données** (40 h) — recensement des sources, des flux et des contrôles d'un environnement de données existant.
 5. **Maintenez et documentez un système de stockage des données sécurisé et performant** (40 h) — maintenance, documentation, sécurité et performance d'un stockage de données.
+
+## Projets en un coup d'œil
+
+| Projet | Besoin métier | Résultat vérifié | Visibilité |
+|---|---|---|---|
+| 6 — Bâtiments | Prédire énergie et GES de 1 653 bâtiments de Seattle | R² test 0,665069 (énergie) / 0,713933 (GES) | Public |
+| NoSQL santé | Migrer 55 500 lignes médicales vers MongoDB | 55 500 documents, 0 valeur manquante, requêtes < 25 ms | Public |
+| 7 — NosCités | Analyser les locations courte durée et concevoir MongoDB distribué | 95 885 documents Paris, 76 747 disponibles (80,04 %) | Public |
+| 8 — GreenAndCoop | Centraliser et contrôler des données météo multi-sources | 1 719 observations, `dbt test` 18 PASS / 0 ERROR | Public |
+| 9 — InduTechData | Modéliser un SI hybride et démontrer un flux temps réel | 20 tickets, 10 points de checklist sur 11 validés | Public |
+| 10 — BottleNeck | Rapprocher ERP/Web et détecter les vins premium | 714 produits, 70 568,60 €, 30 premium / 684 ordinaires | Privé |
+| 11 — Puls-Events | Recommander des événements culturels sourcés en Bretagne | 4 678 événements, 7 525 vecteurs, 172 tests réussis | Privé |
+| 12 — Sport Data | Contrôler les pratiques sportives et estimer leur coût | 161 salariés, 3 517 activités, 9 tests réussis | Privé |
+| 13 — POC → MVP | Concevoir le passage à l'échelle et outiller le pilotage | Étude AWS, backlog, budget paramétrable (non déployé) | Livrables |
+| SciEvent Manager | Gérer des manifestations scientifiques multi-institutions | 300 assertions RLS, 24 tests locaux | Privé |
+| Reproductibilité | Reproduire une étude épidémiologique synthétique | 48 directions de perturbation, `identity_defect = 0,0` | Public |
+
+Chaque résultat est donné avec sa réserve dans les fiches détaillées ci-dessous.
 
 ## Synthèse des compétences démontrées
 
@@ -153,6 +173,18 @@ Ces cinq modules valident les fondamentaux du parcours avant les projets de mise
 La démarche suivie sur l'ensemble du parcours privilégie des pipelines reproductibles, des contrôles de qualité explicites et une distinction claire entre résultats mesurés et hypothèses : chaque projet documente ses sources, ses critères d'acceptation et les limites de ses mesures. Cette rigueur s'applique autant aux données métier qu'aux estimations budgétaires du Projet 13.
 
 **Accès au jury :** les dépôts publics sont directement consultables ; pour les quatre dépôts privés (`bottleneck-kestra-pipeline`, `projet11-puls-events-rag`, `sport-data-solution-option-b`, `scievent-manager`) et les livrables du Projet 13, l'accès est accordé sur demande par ajout comme collaborateur sur le compte GitHub `AB-AbouBakre`. Aucun secret ni jeu de données personnel n'est inclus dans ce portfolio.
+
+## Formations
+
+- **[Data Engineer](https://openclassrooms.com/fr/paths/1039-data-engineer)** — formation en ligne OpenClassrooms, 2026 : 13 projets, modules 1 à 5 validés, projets 6 à 13 réalisés, soutenance du Projet 13 programmée.
+- **Démarche et outils** : Python, SQL, MongoDB, PostgreSQL, Airbyte, dbt, Kestra, Docker, AWS, Mistral, FAISS et tests automatisés.
+
+## Contact
+
+- **Profil GitHub :** https://github.com/AB-AbouBakre
+- **Dépôt du portfolio :** https://github.com/AB-AbouBakre/portfolio-data-engineer
+- **Version Web :** https://ab-aboubakre.github.io/portfolio-data-engineer/
+- Les dépôts privés et les livrables du Projet 13 sont partagés sur demande par ajout comme collaborateur sur `AB-AbouBakre`.
 
 ## Références utiles
 
