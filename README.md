@@ -1,6 +1,6 @@
 # Abdellah ABOU-BAKRE — Portfolio Data Engineer
 
-Portfolio professionnel du parcours Data Engineer OpenClassrooms, complété pour le dépôt final du Projet 13 (décembre 2026).
+Portfolio professionnel du parcours Data Engineer OpenClassrooms : neuf projets du parcours et deux réalisations complémentaires, complété pour le dépôt final du Projet 13 (décembre 2026).
 
 - **Dépôt GitHub :** https://github.com/AB-AbouBakre/portfolio-data-engineer
 - **Page de présentation (GitHub Pages) :** https://ab-aboubakre.github.io/portfolio-data-engineer/
