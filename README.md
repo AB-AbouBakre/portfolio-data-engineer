@@ -6,7 +6,8 @@ Portfolio professionnel : les 13 projets du parcours (modules 1 à 5 et projets 
 
 - **Dépôt GitHub :** https://github.com/AB-AbouBakre/portfolio-data-engineer
 - **Page de présentation (GitHub Pages) :** https://ab-aboubakre.github.io/portfolio-data-engineer/
-- **Contact professionnel :** via le profil GitHub `AB-AbouBakre`
+- **LinkedIn :** https://www.linkedin.com/in/abdellah-abou-bakre-6aa3674b/
+- **Contact professionnel :** via LinkedIn ou le profil GitHub `AB-AbouBakre`
 
 Les projets ci-dessous sont documentés à partir de dépôts réels, de rapports et de sorts d'exécution conservés. Les résultats sont donnés avec leur périmètre et leurs réserves : aucune mesure non reproduite n'est présentée comme une performance générale. Les dépôts marqués **privé** sont communiqués au jury sur demande (ajout comme collaborateur ou passage en public) ; aucun secret, identifiant ni donnée personnelle n'est publié ici.
 
